@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T08:00:42.646Z",
+  "updated": "2026-11-29T08:30:38.400Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -7,16 +7,16 @@
     "below": 20,
     "atOrAbove": 40
   },
-  "balance": 4825.07,
-  "equity": 5600.39,
-  "realizedPnl": 3825.07,
-  "unrealizedPnl": 775.32,
+  "balance": 4644.13,
+  "equity": 5676.12,
+  "realizedPnl": 3644.13,
+  "unrealizedPnl": 1031.99,
   "stats": {
-    "openCount": 5,
-    "closedCount": 456,
+    "openCount": 4,
+    "closedCount": 457,
     "wins": 156,
-    "losses": 298,
-    "winRate": 34.21
+    "losses": 299,
+    "winRate": 34.14
   },
   "open": [
     {
@@ -28,13 +28,13 @@
       "stop": 0.07,
       "target": 0.05605,
       "leverage": 20,
-      "margin": 180.94,
-      "notional": 3618.8,
-      "qty": 55375.67,
+      "margin": 174.15,
+      "notional": 3483,
+      "qty": 53297.63,
       "openedAt": "2026-11-10T17:01:02.753Z",
-      "markPrice": 0.05171,
-      "unrealizedPnl": 755.32,
-      "unrealizedPct": 417.44
+      "markPrice": 0.05129,
+      "unrealizedPnl": 749.36,
+      "unrealizedPct": 430.3
     },
     {
       "id": "2026-11-13T22:30-LINKUSDT-short",
@@ -45,30 +45,13 @@
       "stop": 10.32,
       "target": 8.8,
       "leverage": 20,
-      "margin": 180.94,
-      "notional": 3618.8,
-      "qty": 368.89,
+      "margin": 174.15,
+      "notional": 3483,
+      "qty": 355.05,
       "openedAt": "2026-11-13T22:30:49.957Z",
-      "markPrice": 9.2652,
-      "unrealizedPnl": 200.97,
-      "unrealizedPct": 111.07
-    },
-    {
-      "id": "2026-11-27T19:00-WIFUSDT-long",
-      "symbol": "WIF/USDT",
-      "dir": "long",
-      "grade": "A",
-      "entry": 0.1404,
-      "stop": 0.132,
-      "target": 0.1572,
-      "leverage": 20,
-      "margin": 180.94,
-      "notional": 3618.8,
-      "qty": 25774.93,
-      "openedAt": "2026-11-27T19:00:43.631Z",
-      "markPrice": 0.1322,
-      "unrealizedPnl": -180.94,
-      "unrealizedPct": -100
+      "markPrice": 9.1951,
+      "unrealizedPnl": 218.32,
+      "unrealizedPct": 125.36
     },
     {
       "id": "2026-11-28T01:00-TRXUSDT-short",
@@ -79,13 +62,13 @@
       "stop": 0.3044,
       "target": 0.2931,
       "leverage": 20,
-      "margin": 217.13,
-      "notional": 4342.6,
-      "qty": 14446.44,
+      "margin": 208.99,
+      "notional": 4179.8,
+      "qty": 13904.86,
       "openedAt": "2026-11-28T01:00:45.522Z",
-      "markPrice": 0.3004,
-      "unrealizedPnl": 2.89,
-      "unrealizedPct": 1.33
+      "markPrice": 0.2998,
+      "unrealizedPnl": 11.12,
+      "unrealizedPct": 5.32
     },
     {
       "id": "2026-11-28T19:30-BTCUSDT-short",
@@ -96,13 +79,13 @@
       "stop": 60169,
       "target": 57984,
       "leverage": 40,
-      "margin": 180.94,
-      "notional": 7237.6,
+      "margin": 174.15,
+      "notional": 6966,
       "qty": 0.12,
       "openedAt": "2026-11-28T19:30:52.341Z",
-      "markPrice": 59342,
-      "unrealizedPnl": -2.92,
-      "unrealizedPct": -1.61
+      "markPrice": 58865.2,
+      "unrealizedPnl": 53.19,
+      "unrealizedPct": 30.54
     }
   ],
   "closed": [
@@ -9225,6 +9208,26 @@
       "pnl": -44.85,
       "pnlPct": -24.56,
       "closedAt": "2026-11-29T08:00:40.290Z"
+    },
+    {
+      "id": "2026-11-27T19:00-WIFUSDT-long",
+      "symbol": "WIF/USDT",
+      "dir": "long",
+      "grade": "A",
+      "entry": 0.1404,
+      "stop": 0.132,
+      "target": 0.1572,
+      "leverage": 20,
+      "margin": 180.94,
+      "notional": 3618.8,
+      "qty": 25774.93,
+      "openedAt": "2026-11-27T19:00:43.631Z",
+      "exit": 0.132,
+      "status": "loss",
+      "resultR": -1,
+      "pnl": -180.94,
+      "pnlPct": -100,
+      "closedAt": "2026-11-29T08:30:36.487Z"
     }
   ],
   "equityCurve": [
@@ -11055,6 +11058,10 @@
     {
       "t": "2026-11-29T08:00:40.290Z",
       "balance": 4825.07
+    },
+    {
+      "t": "2026-11-29T08:30:36.487Z",
+      "balance": 4644.13
     }
   ]
 }
