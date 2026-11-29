@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T04:30:33.341Z",
+  "updated": "2026-11-29T05:00:38.475Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -8,9 +8,9 @@
     "atOrAbove": 40
   },
   "balance": 4869.92,
-  "equity": 5770.81,
+  "equity": 5759.68,
   "realizedPnl": 3869.92,
-  "unrealizedPnl": 900.89,
+  "unrealizedPnl": 889.76,
   "stats": {
     "openCount": 6,
     "closedCount": 455,
@@ -32,9 +32,9 @@
       "notional": 3652.4,
       "qty": 55889.82,
       "openedAt": "2026-11-10T17:01:02.753Z",
-      "markPrice": 0.05171,
-      "unrealizedPnl": 762.34,
-      "unrealizedPct": 417.45
+      "markPrice": 0.05182,
+      "unrealizedPnl": 756.19,
+      "unrealizedPct": 414.08
     },
     {
       "id": "2026-11-13T22:30-LINKUSDT-short",
@@ -49,9 +49,9 @@
       "notional": 3652.4,
       "qty": 372.31,
       "openedAt": "2026-11-13T22:30:49.957Z",
-      "markPrice": 9.1411,
-      "unrealizedPnl": 249.04,
-      "unrealizedPct": 136.37
+      "markPrice": 9.132,
+      "unrealizedPnl": 252.43,
+      "unrealizedPct": 138.23
     },
     {
       "id": "2026-11-27T19:00-WIFUSDT-long",
@@ -66,9 +66,9 @@
       "notional": 3652.4,
       "qty": 26014.25,
       "openedAt": "2026-11-27T19:00:43.631Z",
-      "markPrice": 0.1351,
-      "unrealizedPnl": -137.88,
-      "unrealizedPct": -75.5
+      "markPrice": 0.1348,
+      "unrealizedPnl": -145.68,
+      "unrealizedPct": -79.77
     },
     {
       "id": "2026-11-28T01:00-TRXUSDT-short",
@@ -83,9 +83,9 @@
       "notional": 4383,
       "qty": 14580.84,
       "openedAt": "2026-11-28T01:00:45.522Z",
-      "markPrice": 0.2993,
-      "unrealizedPnl": 18.96,
-      "unrealizedPct": 8.65
+      "markPrice": 0.2994,
+      "unrealizedPnl": 17.5,
+      "unrealizedPct": 7.99
     },
     {
       "id": "2026-11-28T18:07-ETHUSDT-short",
@@ -100,9 +100,9 @@
       "notional": 7304.8,
       "qty": 4.44,
       "openedAt": "2026-11-28T18:07:15.626Z",
-      "markPrice": 1642.95,
-      "unrealizedPnl": 8.66,
-      "unrealizedPct": 4.74
+      "markPrice": 1642.93,
+      "unrealizedPnl": 8.75,
+      "unrealizedPct": 4.79
     },
     {
       "id": "2026-11-28T19:30-BTCUSDT-short",
@@ -117,9 +117,9 @@
       "notional": 7304.8,
       "qty": 0.12,
       "openedAt": "2026-11-28T19:30:52.341Z",
-      "markPrice": 59320,
-      "unrealizedPnl": -0.23,
-      "unrealizedPct": -0.13
+      "markPrice": 59313.5,
+      "unrealizedPnl": 0.57,
+      "unrealizedPct": 0.31
     }
   ],
   "closed": [
