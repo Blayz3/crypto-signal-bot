@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T12:30:57.899Z",
+  "updated": "2026-12-01T13:30:55.497Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -8,9 +8,9 @@
     "atOrAbove": 40
   },
   "balance": 4555.04,
-  "equity": 5523.55,
+  "equity": 5567.68,
   "realizedPnl": 3555.04,
-  "unrealizedPnl": 968.51,
+  "unrealizedPnl": 1012.64,
   "stats": {
     "openCount": 3,
     "closedCount": 461,
@@ -32,9 +32,9 @@
       "notional": 3416.2,
       "qty": 52275.44,
       "openedAt": "2026-11-10T17:01:02.753Z",
-      "markPrice": 0.05274,
-      "unrealizedPnl": 659.19,
-      "unrealizedPct": 385.92
+      "markPrice": 0.05218,
+      "unrealizedPnl": 688.47,
+      "unrealizedPct": 403.06
     },
     {
       "id": "2026-11-13T22:30-LINKUSDT-short",
@@ -49,9 +49,9 @@
       "notional": 3416.2,
       "qty": 348.24,
       "openedAt": "2026-11-13T22:30:49.957Z",
-      "markPrice": 9.277,
-      "unrealizedPnl": 185.61,
-      "unrealizedPct": 108.66
+      "markPrice": 9.2263,
+      "unrealizedPnl": 203.27,
+      "unrealizedPct": 119
     },
     {
       "id": "2026-11-29T17:00-XLMUSDT-long",
@@ -66,9 +66,9 @@
       "notional": 3416.2,
       "qty": 28116.87,
       "openedAt": "2026-11-29T17:00:52.529Z",
-      "markPrice": 0.1259,
-      "unrealizedPnl": 123.71,
-      "unrealizedPct": 72.43
+      "markPrice": 0.1258,
+      "unrealizedPnl": 120.9,
+      "unrealizedPct": 70.78
     }
   ],
   "closed": [
