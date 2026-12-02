@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T18:00:52.765Z",
+  "updated": "2026-12-02T18:30:56.247Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -8,11 +8,11 @@
     "atOrAbove": 40
   },
   "balance": 4555.04,
-  "equity": 5676.56,
+  "equity": 5679.5,
   "realizedPnl": 3555.04,
-  "unrealizedPnl": 1121.52,
+  "unrealizedPnl": 1124.46,
   "stats": {
-    "openCount": 4,
+    "openCount": 5,
     "closedCount": 461,
     "wins": 157,
     "losses": 302,
@@ -32,9 +32,9 @@
       "notional": 3416.2,
       "qty": 52275.44,
       "openedAt": "2026-11-10T17:01:02.753Z",
-      "markPrice": 0.05027,
-      "unrealizedPnl": 788.31,
-      "unrealizedPct": 461.51
+      "markPrice": 0.05014,
+      "unrealizedPnl": 795.11,
+      "unrealizedPct": 465.49
     },
     {
       "id": "2026-11-13T22:30-LINKUSDT-short",
@@ -49,9 +49,9 @@
       "notional": 3416.2,
       "qty": 348.24,
       "openedAt": "2026-11-13T22:30:49.957Z",
-      "markPrice": 8.9581,
-      "unrealizedPnl": 296.66,
-      "unrealizedPct": 173.68
+      "markPrice": 8.9363,
+      "unrealizedPnl": 304.25,
+      "unrealizedPct": 178.12
     },
     {
       "id": "2026-11-29T17:00-XLMUSDT-long",
@@ -66,9 +66,9 @@
       "notional": 3416.2,
       "qty": 28116.87,
       "openedAt": "2026-11-29T17:00:52.529Z",
-      "markPrice": 0.1231,
-      "unrealizedPnl": 44.99,
-      "unrealizedPct": 26.34
+      "markPrice": 0.1223,
+      "unrealizedPnl": 22.49,
+      "unrealizedPct": 13.17
     },
     {
       "id": "2026-12-02T16:01-AVAXUSDT-short",
@@ -83,9 +83,26 @@
       "notional": 3416.2,
       "qty": 527.19,
       "openedAt": "2026-12-02T16:01:14.073Z",
-      "markPrice": 6.496,
-      "unrealizedPnl": -8.44,
-      "unrealizedPct": -4.94
+      "markPrice": 6.472,
+      "unrealizedPnl": 4.22,
+      "unrealizedPct": 2.47
+    },
+    {
+      "id": "2026-12-02T18:30-LTCUSDT-short",
+      "symbol": "LTC/USDT",
+      "dir": "short",
+      "grade": "A",
+      "entry": 42.45,
+      "stop": 42.8,
+      "target": 41.75,
+      "leverage": 40,
+      "margin": 170.81,
+      "notional": 6832.4,
+      "qty": 160.95,
+      "openedAt": "2026-12-02T18:30:54.807Z",
+      "markPrice": 42.46,
+      "unrealizedPnl": -1.61,
+      "unrealizedPct": -0.94
     }
   ],
   "closed": [
