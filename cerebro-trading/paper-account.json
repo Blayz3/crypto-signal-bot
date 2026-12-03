@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T17:00:58.071Z",
+  "updated": "2026-12-03T17:30:55.383Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -8,9 +8,9 @@
     "atOrAbove": 40
   },
   "balance": 5678.22,
-  "equity": 6246.53,
+  "equity": 6350.86,
   "realizedPnl": 4678.22,
-  "unrealizedPnl": 568.31,
+  "unrealizedPnl": 672.64,
   "stats": {
     "openCount": 2,
     "closedCount": 465,
@@ -32,9 +32,9 @@
       "notional": 4258.6,
       "qty": 434.11,
       "openedAt": "2026-11-13T22:30:49.957Z",
-      "markPrice": 8.6326,
-      "unrealizedPnl": 511.12,
-      "unrealizedPct": 240.04
+      "markPrice": 8.5998,
+      "unrealizedPnl": 525.36,
+      "unrealizedPct": 246.73
     },
     {
       "id": "2026-12-03T16:30-BTCUSDT-short",
@@ -49,9 +49,9 @@
       "notional": 8517.2,
       "qty": 0.16,
       "openedAt": "2026-12-03T16:30:48.784Z",
-      "markPrice": 54065.6,
-      "unrealizedPnl": 57.19,
-      "unrealizedPct": 26.86
+      "markPrice": 53489.9,
+      "unrealizedPnl": 147.28,
+      "unrealizedPct": 69.17
     }
   ],
   "closed": [
