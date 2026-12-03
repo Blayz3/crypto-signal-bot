@@ -4,7 +4,7 @@ type: diario
 symbol: LTC/USDT
 action: short
 date: 2026-12-02T18:30:54.809Z
-status: open
+status: win
 orderType: market
 setup: short momentum continuation
 entry: 42.45
@@ -12,7 +12,7 @@ stop: 42.8
 target: 41.75
 rr: 2
 confidence: 60
-result_r: 
+result_r: 3
 ---
 
 # LTC/USDT SHORT — 2026-12-02
