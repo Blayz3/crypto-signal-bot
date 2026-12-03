@@ -4,7 +4,7 @@ type: diario
 symbol: HBAR/USDT
 action: short
 date: 2026-11-10T17:01:02.756Z
-status: open
+status: win
 orderType: market
 setup: short pullback to EMA200
 entry: 0.06535
@@ -12,7 +12,7 @@ stop: 0.07
 target: 0.05605
 rr: 2
 confidence: 85
-result_r: 
+result_r: 3
 ---
 
 # HBAR/USDT SHORT — 2026-11-10
