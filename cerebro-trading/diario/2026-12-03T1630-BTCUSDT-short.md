@@ -4,7 +4,7 @@ type: diario
 symbol: BTC/USDT
 action: short
 date: 2026-12-03T16:30:48.787Z
-status: open
+status: win
 orderType: market
 setup: short momentum continuation
 entry: 54431.1
@@ -12,7 +12,7 @@ stop: 55850
 target: 51500
 rr: 2.07
 confidence: 65
-result_r: 
+result_r: 1.03
 ---
 
 # BTC/USDT SHORT — 2026-12-03

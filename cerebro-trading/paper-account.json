@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T21:01:00.515Z",
+  "updated": "2026-12-03T21:30:57.868Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -7,16 +7,16 @@
     "below": 20,
     "atOrAbove": 40
   },
-  "balance": 5678.22,
-  "equity": 6490.13,
-  "realizedPnl": 4678.22,
-  "unrealizedPnl": 811.91,
+  "balance": 5906.91,
+  "equity": 6399.15,
+  "realizedPnl": 4906.91,
+  "unrealizedPnl": 492.24,
   "stats": {
-    "openCount": 2,
-    "closedCount": 465,
-    "wins": 160,
+    "openCount": 1,
+    "closedCount": 466,
+    "wins": 161,
     "losses": 303,
-    "winRate": 34.41
+    "winRate": 34.55
   },
   "open": [
     {
@@ -28,30 +28,13 @@
       "stop": 10.32,
       "target": 8.8,
       "leverage": 20,
-      "margin": 212.93,
-      "notional": 4258.6,
-      "qty": 434.11,
+      "margin": 221.51,
+      "notional": 4430.2,
+      "qty": 451.6,
       "openedAt": "2026-11-13T22:30:49.957Z",
-      "markPrice": 8.5556,
-      "unrealizedPnl": 544.55,
-      "unrealizedPct": 255.74
-    },
-    {
-      "id": "2026-12-03T16:30-BTCUSDT-short",
-      "symbol": "BTC/USDT",
-      "dir": "short",
-      "grade": "A",
-      "entry": 54431.1,
-      "stop": 55850,
-      "target": 51500,
-      "leverage": 40,
-      "margin": 212.93,
-      "notional": 8517.2,
-      "qty": 0.16,
-      "openedAt": "2026-12-03T16:30:48.784Z",
-      "markPrice": 52722.5,
-      "unrealizedPnl": 267.36,
-      "unrealizedPct": 125.56
+      "markPrice": 8.72,
+      "unrealizedPnl": 492.24,
+      "unrealizedPct": 222.22
     }
   ],
   "closed": [
@@ -9354,6 +9337,26 @@
       "pnl": 850.49,
       "pnlPct": 469.78,
       "closedAt": "2026-12-03T12:30:34.346Z"
+    },
+    {
+      "id": "2026-12-03T16:30-BTCUSDT-short",
+      "symbol": "BTC/USDT",
+      "dir": "short",
+      "grade": "A",
+      "entry": 54431.1,
+      "stop": 55850,
+      "target": 51500,
+      "leverage": 40,
+      "margin": 212.93,
+      "notional": 8517.2,
+      "qty": 0.16,
+      "openedAt": "2026-12-03T16:30:48.784Z",
+      "exit": 52969.63,
+      "status": "win",
+      "resultR": 1.03,
+      "pnl": 228.69,
+      "pnlPct": 107.4,
+      "closedAt": "2026-12-03T21:30:35.862Z"
     }
   ],
   "equityCurve": [
@@ -11220,6 +11223,10 @@
     {
       "t": "2026-12-03T12:30:34.346Z",
       "balance": 5678.22
+    },
+    {
+      "t": "2026-12-03T21:30:35.862Z",
+      "balance": 5906.91
     }
   ]
 }
