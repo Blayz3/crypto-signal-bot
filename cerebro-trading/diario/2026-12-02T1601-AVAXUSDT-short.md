@@ -4,7 +4,7 @@ type: diario
 symbol: AVAX/USDT
 action: short
 date: 2026-12-02T16:01:14.075Z
-status: open
+status: win
 orderType: market
 setup: short momentum continuation
 entry: 6.48
@@ -12,7 +12,7 @@ stop: 6.58
 target: 6.28
 rr: 2
 confidence: 72
-result_r: 
+result_r: 3
 ---
 
 # AVAX/USDT SHORT — 2026-12-02
