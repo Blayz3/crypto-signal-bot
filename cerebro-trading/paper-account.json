@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T05:30:46.657Z",
+  "updated": "2026-12-03T06:00:42.642Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -8,9 +8,9 @@
     "atOrAbove": 40
   },
   "balance": 4665.73,
-  "equity": 6071.61,
+  "equity": 6145.69,
   "realizedPnl": 3665.73,
-  "unrealizedPnl": 1405.88,
+  "unrealizedPnl": 1479.96,
   "stats": {
     "openCount": 3,
     "closedCount": 463,
@@ -32,9 +32,9 @@
       "notional": 3499.2,
       "qty": 53545.52,
       "openedAt": "2026-11-10T17:01:02.753Z",
-      "markPrice": 0.04916,
-      "unrealizedPnl": 866.9,
-      "unrealizedPct": 495.48
+      "markPrice": 0.04875,
+      "unrealizedPnl": 888.86,
+      "unrealizedPct": 508.04
     },
     {
       "id": "2026-11-13T22:30-LINKUSDT-short",
@@ -49,9 +49,9 @@
       "notional": 3499.2,
       "qty": 356.7,
       "openedAt": "2026-11-13T22:30:49.957Z",
-      "markPrice": 8.6956,
-      "unrealizedPnl": 397.5,
-      "unrealizedPct": 227.19
+      "markPrice": 8.66,
+      "unrealizedPnl": 410.2,
+      "unrealizedPct": 234.45
     },
     {
       "id": "2026-12-02T16:01-AVAXUSDT-short",
@@ -66,9 +66,9 @@
       "notional": 3499.2,
       "qty": 540,
       "openedAt": "2026-12-02T16:01:14.073Z",
-      "markPrice": 6.218,
-      "unrealizedPnl": 141.48,
-      "unrealizedPct": 80.86
+      "markPrice": 6.145,
+      "unrealizedPnl": 180.9,
+      "unrealizedPct": 103.4
     }
   ],
   "closed": [
