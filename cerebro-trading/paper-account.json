@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T09:00:46.681Z",
+  "updated": "2026-12-03T09:30:41.550Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -8,9 +8,9 @@
     "atOrAbove": 40
   },
   "balance": 4827.73,
-  "equity": 6129.1,
+  "equity": 6182.41,
   "realizedPnl": 3827.73,
-  "unrealizedPnl": 1301.37,
+  "unrealizedPnl": 1354.68,
   "stats": {
     "openCount": 2,
     "closedCount": 464,
@@ -32,9 +32,9 @@
       "notional": 3620.8,
       "qty": 55406.27,
       "openedAt": "2026-11-10T17:01:02.753Z",
-      "markPrice": 0.05017,
-      "unrealizedPnl": 841.07,
-      "unrealizedPct": 464.58
+      "markPrice": 0.04966,
+      "unrealizedPnl": 869.32,
+      "unrealizedPct": 480.18
     },
     {
       "id": "2026-11-13T22:30-LINKUSDT-short",
@@ -49,9 +49,9 @@
       "notional": 3620.8,
       "qty": 369.09,
       "openedAt": "2026-11-13T22:30:49.957Z",
-      "markPrice": 8.5629,
-      "unrealizedPnl": 460.3,
-      "unrealizedPct": 254.25
+      "markPrice": 8.495,
+      "unrealizedPnl": 485.36,
+      "unrealizedPct": 268.1
     }
   ],
   "closed": [
