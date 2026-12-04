@@ -4,7 +4,7 @@ type: diario
 symbol: SUI/USDT
 action: short
 date: 2026-12-04T18:30:49.526Z
-status: open
+status: win
 orderType: market
 setup: short momentum continuation
 entry: 0.6144
@@ -12,7 +12,7 @@ stop: 0.62
 target: 0.6032
 rr: 2
 confidence: 45
-result_r: 
+result_r: 1
 ---
 
 # SUI/USDT SHORT — 2026-12-04
