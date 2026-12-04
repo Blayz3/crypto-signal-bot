@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T02:00:53.541Z",
+  "updated": "2026-12-04T02:30:49.441Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -8,11 +8,11 @@
     "atOrAbove": 40
   },
   "balance": 5906.91,
-  "equity": 6518.41,
+  "equity": 6554.22,
   "realizedPnl": 4906.91,
-  "unrealizedPnl": 611.5,
+  "unrealizedPnl": 647.31,
   "stats": {
-    "openCount": 2,
+    "openCount": 3,
     "closedCount": 466,
     "wins": 161,
     "losses": 303,
@@ -32,9 +32,9 @@
       "notional": 4430.2,
       "qty": 451.6,
       "openedAt": "2026-11-13T22:30:49.957Z",
-      "markPrice": 8.6551,
-      "unrealizedPnl": 521.55,
-      "unrealizedPct": 235.45
+      "markPrice": 8.6156,
+      "unrealizedPnl": 539.39,
+      "unrealizedPct": 243.51
     },
     {
       "id": "2026-12-03T22:30-XRPUSDT-short",
@@ -49,9 +49,26 @@
       "notional": 4430.2,
       "qty": 5070.62,
       "openedAt": "2026-12-03T22:30:51.162Z",
-      "markPrice": 0.85596,
-      "unrealizedPnl": 89.95,
-      "unrealizedPct": 40.61
+      "markPrice": 0.85271,
+      "unrealizedPnl": 106.43,
+      "unrealizedPct": 48.05
+    },
+    {
+      "id": "2026-12-04T02:30-BNBUSDT-short",
+      "symbol": "BNB/USDT",
+      "dir": "short",
+      "grade": "A",
+      "entry": 516.37,
+      "stop": 524,
+      "target": 501,
+      "leverage": 40,
+      "margin": 221.51,
+      "notional": 8860.4,
+      "qty": 17.16,
+      "openedAt": "2026-12-04T02:30:47.864Z",
+      "markPrice": 516.283,
+      "unrealizedPnl": 1.49,
+      "unrealizedPct": 0.67
     }
   ],
   "closed": [
