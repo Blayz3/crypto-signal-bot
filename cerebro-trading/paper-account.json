@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T22:30:47.370Z",
+  "updated": "2026-12-04T23:00:58.238Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -7,35 +7,18 @@
     "below": 20,
     "atOrAbove": 40
   },
-  "balance": 6336.1,
-  "equity": 8111.22,
-  "realizedPnl": 5336.1,
-  "unrealizedPnl": 1775.12,
+  "balance": 7674.68,
+  "equity": 8667.83,
+  "realizedPnl": 6674.68,
+  "unrealizedPnl": 993.15,
   "stats": {
-    "openCount": 3,
-    "closedCount": 468,
-    "wins": 163,
+    "openCount": 1,
+    "closedCount": 470,
+    "wins": 165,
     "losses": 303,
-    "winRate": 34.83
+    "winRate": 35.11
   },
   "open": [
-    {
-      "id": "2026-11-13T22:30-LINKUSDT-short",
-      "symbol": "LINK/USDT",
-      "dir": "short",
-      "grade": "A",
-      "entry": 9.81,
-      "stop": 10.32,
-      "target": 8.8,
-      "leverage": 20,
-      "margin": 237.6,
-      "notional": 4752,
-      "qty": 484.4,
-      "openedAt": "2026-11-13T22:30:49.957Z",
-      "markPrice": 7.9786,
-      "unrealizedPnl": 887.14,
-      "unrealizedPct": 373.38
-    },
     {
       "id": "2026-12-03T22:30-XRPUSDT-short",
       "symbol": "XRP/USDT",
@@ -45,30 +28,13 @@
       "stop": 0.92,
       "target": 0.78,
       "leverage": 20,
-      "margin": 237.6,
-      "notional": 4752,
-      "qty": 5438.94,
+      "margin": 287.8,
+      "notional": 5756,
+      "qty": 6588.07,
       "openedAt": "2026-12-03T22:30:51.162Z",
-      "markPrice": 0.7698,
-      "unrealizedPnl": 565.11,
-      "unrealizedPct": 237.84
-    },
-    {
-      "id": "2026-12-04T16:30-TAOUSDT-short",
-      "symbol": "TAO/USDT",
-      "dir": "short",
-      "grade": "A",
-      "entry": 163.96,
-      "stop": 167.09,
-      "target": 157.7,
-      "leverage": 40,
-      "margin": 237.6,
-      "notional": 9504,
-      "qty": 57.97,
-      "openedAt": "2026-12-04T16:30:48.935Z",
-      "markPrice": 158.39,
-      "unrealizedPnl": 322.87,
-      "unrealizedPct": 135.89
+      "markPrice": 0.72295,
+      "unrealizedPnl": 993.15,
+      "unrealizedPct": 345.08
     }
   ],
   "closed": [
@@ -9431,6 +9397,46 @@
       "pnl": 33.85,
       "pnlPct": 14.32,
       "closedAt": "2026-12-04T21:00:38.897Z"
+    },
+    {
+      "id": "2026-11-13T22:30-LINKUSDT-short",
+      "symbol": "LINK/USDT",
+      "dir": "short",
+      "grade": "A",
+      "entry": 9.81,
+      "stop": 10.32,
+      "target": 8.8,
+      "leverage": 20,
+      "margin": 237.6,
+      "notional": 4752,
+      "qty": 484.4,
+      "openedAt": "2026-11-13T22:30:49.957Z",
+      "exit": 8.3,
+      "status": "win",
+      "resultR": 2.97,
+      "pnl": 731.45,
+      "pnlPct": 307.85,
+      "closedAt": "2026-12-04T23:00:38.200Z"
+    },
+    {
+      "id": "2026-12-04T16:30-TAOUSDT-short",
+      "symbol": "TAO/USDT",
+      "dir": "short",
+      "grade": "A",
+      "entry": 163.96,
+      "stop": 167.09,
+      "target": 157.7,
+      "leverage": 40,
+      "margin": 265.03,
+      "notional": 10601.2,
+      "qty": 64.66,
+      "openedAt": "2026-12-04T16:30:48.935Z",
+      "exit": 154.57,
+      "status": "win",
+      "resultR": 3,
+      "pnl": 607.13,
+      "pnlPct": 229.08,
+      "closedAt": "2026-12-04T23:00:38.590Z"
     }
   ],
   "equityCurve": [
@@ -11309,6 +11315,14 @@
     {
       "t": "2026-12-04T21:00:38.897Z",
       "balance": 6336.1
+    },
+    {
+      "t": "2026-12-04T23:00:38.200Z",
+      "balance": 7067.55
+    },
+    {
+      "t": "2026-12-04T23:00:38.590Z",
+      "balance": 7674.68
     }
   ]
 }
