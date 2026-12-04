@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T05:00:40.530Z",
+  "updated": "2026-12-04T05:28:49.091Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -8,9 +8,9 @@
     "atOrAbove": 40
   },
   "balance": 5906.91,
-  "equity": 6813.72,
+  "equity": 6787.24,
   "realizedPnl": 4906.91,
-  "unrealizedPnl": 906.81,
+  "unrealizedPnl": 880.33,
   "stats": {
     "openCount": 3,
     "closedCount": 466,
@@ -32,9 +32,9 @@
       "notional": 4430.2,
       "qty": 451.6,
       "openedAt": "2026-11-13T22:30:49.957Z",
-      "markPrice": 8.5155,
-      "unrealizedPnl": 584.6,
-      "unrealizedPct": 263.92
+      "markPrice": 8.5252,
+      "unrealizedPnl": 580.22,
+      "unrealizedPct": 261.94
     },
     {
       "id": "2026-12-03T22:30-XRPUSDT-short",
@@ -49,9 +49,9 @@
       "notional": 4430.2,
       "qty": 5070.62,
       "openedAt": "2026-12-03T22:30:51.162Z",
-      "markPrice": 0.84184,
-      "unrealizedPnl": 161.55,
-      "unrealizedPct": 72.93
+      "markPrice": 0.84473,
+      "unrealizedPnl": 146.9,
+      "unrealizedPct": 66.32
     },
     {
       "id": "2026-12-04T02:30-BNBUSDT-short",
@@ -66,9 +66,9 @@
       "notional": 8860.4,
       "qty": 17.16,
       "openedAt": "2026-12-04T02:30:47.864Z",
-      "markPrice": 507.007,
-      "unrealizedPnl": 160.66,
-      "unrealizedPct": 72.53
+      "markPrice": 507.441,
+      "unrealizedPnl": 153.21,
+      "unrealizedPct": 69.17
     }
   ],
   "closed": [
