@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T23:00:58.238Z",
+  "updated": "2026-12-04T23:30:46.292Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -7,36 +7,18 @@
     "below": 20,
     "atOrAbove": 40
   },
-  "balance": 7674.68,
-  "equity": 8667.83,
-  "realizedPnl": 6674.68,
-  "unrealizedPnl": 993.15,
+  "balance": 8621.39,
+  "equity": 8621.39,
+  "realizedPnl": 7621.39,
+  "unrealizedPnl": 0,
   "stats": {
-    "openCount": 1,
-    "closedCount": 470,
-    "wins": 165,
+    "openCount": 0,
+    "closedCount": 471,
+    "wins": 166,
     "losses": 303,
-    "winRate": 35.11
+    "winRate": 35.24
   },
-  "open": [
-    {
-      "id": "2026-12-03T22:30-XRPUSDT-short",
-      "symbol": "XRP/USDT",
-      "dir": "short",
-      "grade": "A",
-      "entry": 0.8737,
-      "stop": 0.92,
-      "target": 0.78,
-      "leverage": 20,
-      "margin": 287.8,
-      "notional": 5756,
-      "qty": 6588.07,
-      "openedAt": "2026-12-03T22:30:51.162Z",
-      "markPrice": 0.72295,
-      "unrealizedPnl": 993.15,
-      "unrealizedPct": 345.08
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "id": "2026-07-01T00:31-BTCUSDT-short",
@@ -9437,6 +9419,26 @@
       "pnl": 607.13,
       "pnlPct": 229.08,
       "closedAt": "2026-12-04T23:00:38.590Z"
+    },
+    {
+      "id": "2026-12-03T22:30-XRPUSDT-short",
+      "symbol": "XRP/USDT",
+      "dir": "short",
+      "grade": "A",
+      "entry": 0.8737,
+      "stop": 0.92,
+      "target": 0.78,
+      "leverage": 20,
+      "margin": 287.8,
+      "notional": 5756,
+      "qty": 6588.07,
+      "openedAt": "2026-12-03T22:30:51.162Z",
+      "exit": 0.73,
+      "status": "win",
+      "resultR": 3.04,
+      "pnl": 946.71,
+      "pnlPct": 328.95,
+      "closedAt": "2026-12-04T23:30:34.923Z"
     }
   ],
   "equityCurve": [
@@ -11323,6 +11325,10 @@
     {
       "t": "2026-12-04T23:00:38.590Z",
       "balance": 7674.68
+    },
+    {
+      "t": "2026-12-04T23:30:34.923Z",
+      "balance": 8621.39
     }
   ]
 }

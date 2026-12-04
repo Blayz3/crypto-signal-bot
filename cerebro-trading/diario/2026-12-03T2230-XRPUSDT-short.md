@@ -4,7 +4,7 @@ type: diario
 symbol: XRP/USDT
 action: short
 date: 2026-12-03T22:30:51.166Z
-status: open
+status: win
 orderType: market
 setup: short momentum continuation
 entry: 0.8737
@@ -12,7 +12,7 @@ stop: 0.92
 target: 0.78
 rr: 2.02
 confidence: 68
-result_r: 
+result_r: 3.04
 ---
 
 # XRP/USDT SHORT — 2026-12-03
