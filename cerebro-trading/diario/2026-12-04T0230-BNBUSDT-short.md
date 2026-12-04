@@ -4,7 +4,7 @@ type: diario
 symbol: BNB/USDT
 action: short
 date: 2026-12-04T02:30:47.866Z
-status: open
+status: win
 orderType: limit
 setup: short momentum continuation
 entry: 516.37
@@ -12,7 +12,7 @@ stop: 524
 target: 501
 rr: 2.01
 confidence: 65
-result_r: 
+result_r: 3.02
 ---
 
 # BNB/USDT SHORT — 2026-12-04
