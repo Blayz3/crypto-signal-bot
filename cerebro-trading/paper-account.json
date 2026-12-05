@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T17:00:52.333Z",
+  "updated": "2026-12-05T17:30:49.123Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -8,11 +8,11 @@
     "atOrAbove": 40
   },
   "balance": 8486.93,
-  "equity": 8674.3,
+  "equity": 8351.54,
   "realizedPnl": 7486.93,
-  "unrealizedPnl": 187.37,
+  "unrealizedPnl": -135.39,
   "stats": {
-    "openCount": 2,
+    "openCount": 3,
     "closedCount": 472,
     "wins": 166,
     "losses": 304,
@@ -32,7 +32,7 @@
       "notional": 0,
       "qty": 0,
       "openedAt": "2026-12-05T11:00:54.114Z",
-      "markPrice": 0.04522,
+      "markPrice": 0.04625,
       "unrealizedPnl": 0,
       "unrealizedPct": null
     },
@@ -49,9 +49,26 @@
       "notional": 12730.4,
       "qty": 217.61,
       "openedAt": "2026-12-05T14:00:46.226Z",
-      "markPrice": 57.639,
-      "unrealizedPnl": 187.37,
-      "unrealizedPct": 58.87
+      "markPrice": 59.133,
+      "unrealizedPnl": -137.75,
+      "unrealizedPct": -43.28
+    },
+    {
+      "id": "2026-12-05T17:30-ETHUSDT-short",
+      "symbol": "ETH/USDT",
+      "dir": "short",
+      "grade": "A",
+      "entry": 1349.82,
+      "stop": 1395,
+      "target": 1253.86,
+      "leverage": 40,
+      "margin": 318.26,
+      "notional": 12730.4,
+      "qty": 9.43,
+      "openedAt": "2026-12-05T17:30:47.543Z",
+      "markPrice": 1349.57,
+      "unrealizedPnl": 2.36,
+      "unrealizedPct": 0.74
     }
   ],
   "closed": [
