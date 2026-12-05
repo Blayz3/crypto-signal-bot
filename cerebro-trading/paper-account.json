@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T14:30:48.703Z",
+  "updated": "2026-12-05T15:00:49.556Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -8,9 +8,9 @@
     "atOrAbove": 40
   },
   "balance": 8621.39,
-  "equity": 8712.91,
+  "equity": 8996.53,
   "realizedPnl": 7621.39,
-  "unrealizedPnl": 91.52,
+  "unrealizedPnl": 375.14,
   "stats": {
     "openCount": 2,
     "closedCount": 471,
@@ -32,7 +32,7 @@
       "notional": 0,
       "qty": 0,
       "openedAt": "2026-12-05T11:00:54.114Z",
-      "markPrice": 0.04522,
+      "markPrice": 0.04449,
       "unrealizedPnl": 0,
       "unrealizedPct": null
     },
@@ -49,9 +49,9 @@
       "notional": 12932,
       "qty": 221.06,
       "openedAt": "2026-12-05T14:00:46.226Z",
-      "markPrice": 58.086,
-      "unrealizedPnl": 91.52,
-      "unrealizedPct": 28.31
+      "markPrice": 56.803,
+      "unrealizedPnl": 375.14,
+      "unrealizedPct": 116.03
     }
   ],
   "closed": [
