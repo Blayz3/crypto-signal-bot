@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T10:30:32.474Z",
+  "updated": "2026-12-05T11:00:55.778Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -12,13 +12,31 @@
   "realizedPnl": 7621.39,
   "unrealizedPnl": 0,
   "stats": {
-    "openCount": 0,
+    "openCount": 1,
     "closedCount": 471,
     "wins": 166,
     "losses": 303,
     "winRate": 35.24
   },
-  "open": [],
+  "open": [
+    {
+      "id": "2026-12-05T11:00-HBARUSDT-long",
+      "symbol": "HBAR/USDT",
+      "dir": "long",
+      "grade": "C",
+      "entry": 0.04435,
+      "stop": 0.040802,
+      "target": 0.051446,
+      "leverage": 20,
+      "margin": 0,
+      "notional": 0,
+      "qty": 0,
+      "openedAt": "2026-12-05T11:00:54.114Z",
+      "markPrice": 0.04435,
+      "unrealizedPnl": 0,
+      "unrealizedPct": null
+    }
+  ],
   "closed": [
     {
       "id": "2026-07-01T00:31-BTCUSDT-short",
