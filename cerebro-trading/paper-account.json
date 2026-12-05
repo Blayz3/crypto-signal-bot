@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T17:30:49.123Z",
+  "updated": "2026-12-05T18:00:59.214Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -7,16 +7,16 @@
     "below": 20,
     "atOrAbove": 40
   },
-  "balance": 8486.93,
-  "equity": 8351.54,
-  "realizedPnl": 7486.93,
-  "unrealizedPnl": -135.39,
+  "balance": 8168.67,
+  "equity": 8142.44,
+  "realizedPnl": 7168.67,
+  "unrealizedPnl": -26.23,
   "stats": {
-    "openCount": 3,
-    "closedCount": 472,
+    "openCount": 2,
+    "closedCount": 473,
     "wins": 166,
-    "losses": 304,
-    "winRate": 35.17
+    "losses": 305,
+    "winRate": 35.1
   },
   "open": [
     {
@@ -32,26 +32,9 @@
       "notional": 0,
       "qty": 0,
       "openedAt": "2026-12-05T11:00:54.114Z",
-      "markPrice": 0.04625,
+      "markPrice": 0.04642,
       "unrealizedPnl": 0,
       "unrealizedPct": null
-    },
-    {
-      "id": "2026-12-05T14:00-HYPEUSDT-short",
-      "symbol": "HYPE/USDT",
-      "dir": "short",
-      "grade": "A",
-      "entry": 58.5,
-      "stop": 60.5,
-      "target": 52.5,
-      "leverage": 40,
-      "margin": 318.26,
-      "notional": 12730.4,
-      "qty": 217.61,
-      "openedAt": "2026-12-05T14:00:46.226Z",
-      "markPrice": 59.133,
-      "unrealizedPnl": -137.75,
-      "unrealizedPct": -43.28
     },
     {
       "id": "2026-12-05T17:30-ETHUSDT-short",
@@ -62,13 +45,13 @@
       "stop": 1395,
       "target": 1253.86,
       "leverage": 40,
-      "margin": 318.26,
-      "notional": 12730.4,
-      "qty": 9.43,
+      "margin": 306.33,
+      "notional": 12253.2,
+      "qty": 9.08,
       "openedAt": "2026-12-05T17:30:47.543Z",
-      "markPrice": 1349.57,
-      "unrealizedPnl": 2.36,
-      "unrealizedPct": 0.74
+      "markPrice": 1352.71,
+      "unrealizedPnl": -26.23,
+      "unrealizedPct": -8.56
     }
   ],
   "closed": [
@@ -9511,6 +9494,26 @@
       "pnl": -134.46,
       "pnlPct": -41.59,
       "closedAt": "2026-12-05T17:00:39.285Z"
+    },
+    {
+      "id": "2026-12-05T14:00-HYPEUSDT-short",
+      "symbol": "HYPE/USDT",
+      "dir": "short",
+      "grade": "A",
+      "entry": 58.5,
+      "stop": 60.5,
+      "target": 52.5,
+      "leverage": 40,
+      "margin": 318.26,
+      "notional": 12730.4,
+      "qty": 217.61,
+      "openedAt": "2026-12-05T14:00:46.226Z",
+      "exit": 60.5,
+      "status": "loss",
+      "resultR": -1,
+      "pnl": -318.26,
+      "pnlPct": -100,
+      "closedAt": "2026-12-05T18:00:41.346Z"
     }
   ],
   "equityCurve": [
@@ -11405,6 +11408,10 @@
     {
       "t": "2026-12-05T17:00:39.285Z",
       "balance": 8486.93
+    },
+    {
+      "t": "2026-12-05T18:00:41.346Z",
+      "balance": 8168.67
     }
   ]
 }
