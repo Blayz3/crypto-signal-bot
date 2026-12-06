@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T20:30:46.383Z",
+  "updated": "2026-12-06T21:00:52.667Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -8,11 +8,11 @@
     "atOrAbove": 40
   },
   "balance": 6922.96,
-  "equity": 6544.84,
+  "equity": 6547.82,
   "realizedPnl": 5922.96,
-  "unrealizedPnl": -378.12,
+  "unrealizedPnl": -375.14,
   "stats": {
-    "openCount": 5,
+    "openCount": 6,
     "closedCount": 478,
     "wins": 166,
     "losses": 310,
@@ -32,7 +32,7 @@
       "notional": 0,
       "qty": 0,
       "openedAt": "2026-12-05T11:00:54.114Z",
-      "markPrice": 0.05032,
+      "markPrice": 0.05017,
       "unrealizedPnl": 0,
       "unrealizedPct": null
     },
@@ -66,9 +66,9 @@
       "notional": 6230.6,
       "qty": 2137.43,
       "openedAt": "2026-12-06T14:00:50.667Z",
-      "markPrice": 2.9643,
-      "unrealizedPnl": -105.38,
-      "unrealizedPct": -33.83
+      "markPrice": 2.975,
+      "unrealizedPnl": -128.25,
+      "unrealizedPct": -41.17
     },
     {
       "id": "2026-12-06T19:00-TAOUSDT-short",
@@ -83,9 +83,9 @@
       "notional": 10384.4,
       "qty": 66.78,
       "openedAt": "2026-12-06T19:00:46.297Z",
-      "markPrice": 158.44,
-      "unrealizedPnl": -196.34,
-      "unrealizedPct": -75.63
+      "markPrice": 158.07,
+      "unrealizedPnl": -171.63,
+      "unrealizedPct": -66.11
     },
     {
       "id": "2026-12-06T20:00-UNIUSDT-short",
@@ -100,9 +100,26 @@
       "notional": 5192.2,
       "qty": 1284.5,
       "openedAt": "2026-12-06T20:00:47.530Z",
-      "markPrice": 4.0514,
-      "unrealizedPnl": -11.82,
-      "unrealizedPct": -4.55
+      "markPrice": 4.0613,
+      "unrealizedPnl": -24.53,
+      "unrealizedPct": -9.45
+    },
+    {
+      "id": "2026-12-06T21:00-XRPUSDT-short",
+      "symbol": "XRP/USDT",
+      "dir": "short",
+      "grade": "A",
+      "entry": 0.78,
+      "stop": 0.838,
+      "target": 0.7,
+      "leverage": 20,
+      "margin": 259.61,
+      "notional": 5192.2,
+      "qty": 6656.67,
+      "openedAt": "2026-12-06T21:00:50.769Z",
+      "markPrice": 0.77792,
+      "unrealizedPnl": 13.85,
+      "unrealizedPct": 5.33
     }
   ],
   "closed": [
