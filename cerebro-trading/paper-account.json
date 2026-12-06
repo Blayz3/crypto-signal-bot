@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T11:00:54.540Z",
+  "updated": "2026-12-06T11:30:51.119Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -8,11 +8,11 @@
     "atOrAbove": 40
   },
   "balance": 7862.34,
-  "equity": 7527.29,
+  "equity": 7481.95,
   "realizedPnl": 6862.34,
-  "unrealizedPnl": -335.05,
+  "unrealizedPnl": -380.39,
   "stats": {
-    "openCount": 4,
+    "openCount": 5,
     "closedCount": 474,
     "wins": 166,
     "losses": 306,
@@ -32,7 +32,7 @@
       "notional": 0,
       "qty": 0,
       "openedAt": "2026-12-05T11:00:54.114Z",
-      "markPrice": 0.04892,
+      "markPrice": 0.04912,
       "unrealizedPnl": 0,
       "unrealizedPct": null
     },
@@ -49,7 +49,7 @@
       "notional": 11793.6,
       "qty": 208.63,
       "openedAt": "2026-12-05T20:30:44.223Z",
-      "markPrice": 59.98,
+      "markPrice": 60.2,
       "unrealizedPnl": -294.84,
       "unrealizedPct": -100
     },
@@ -66,9 +66,9 @@
       "notional": 5896.8,
       "qty": 7915.17,
       "openedAt": "2026-12-05T21:25:40.605Z",
-      "markPrice": 0.75008,
-      "unrealizedPnl": -40.21,
-      "unrealizedPct": -13.64
+      "markPrice": 0.74949,
+      "unrealizedPnl": -35.54,
+      "unrealizedPct": -12.05
     },
     {
       "id": "2026-12-06T11:00-BCHUSDT-short",
@@ -83,9 +83,26 @@
       "notional": 14152.4,
       "qty": 81.87,
       "openedAt": "2026-12-06T11:00:52.806Z",
-      "markPrice": 172.87,
-      "unrealizedPnl": 0,
-      "unrealizedPct": 0
+      "markPrice": 173.49,
+      "unrealizedPnl": -50.76,
+      "unrealizedPct": -14.35
+    },
+    {
+      "id": "2026-12-06T11:30-BTCUSDT-short",
+      "symbol": "BTC/USDT",
+      "dir": "short",
+      "grade": "A+",
+      "entry": 45090.9,
+      "stop": 45688.46,
+      "target": 43900,
+      "leverage": 40,
+      "margin": 353.81,
+      "notional": 14152.4,
+      "qty": 0.31,
+      "openedAt": "2026-12-06T11:30:48.926Z",
+      "markPrice": 45088.5,
+      "unrealizedPnl": 0.75,
+      "unrealizedPct": 0.21
     }
   ],
   "closed": [
