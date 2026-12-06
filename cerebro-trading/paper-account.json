@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T16:00:54.297Z",
+  "updated": "2026-12-06T16:30:51.184Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -7,16 +7,16 @@
     "below": 20,
     "atOrAbove": 40
   },
-  "balance": 7192.69,
-  "equity": 6743.45,
-  "realizedPnl": 6192.69,
-  "unrealizedPnl": -449.24,
+  "balance": 6922.96,
+  "equity": 6663.58,
+  "realizedPnl": 5922.96,
+  "unrealizedPnl": -259.38,
   "stats": {
-    "openCount": 4,
-    "closedCount": 477,
+    "openCount": 3,
+    "closedCount": 478,
     "wins": 166,
-    "losses": 309,
-    "winRate": 34.8
+    "losses": 310,
+    "winRate": 34.73
   },
   "open": [
     {
@@ -32,26 +32,9 @@
       "notional": 0,
       "qty": 0,
       "openedAt": "2026-12-05T11:00:54.114Z",
-      "markPrice": 0.05163,
+      "markPrice": 0.05184,
       "unrealizedPnl": 0,
       "unrealizedPct": null
-    },
-    {
-      "id": "2026-12-05T20:30-SOLUSDT-short",
-      "symbol": "SOL/USDT",
-      "dir": "short",
-      "grade": "A",
-      "entry": 56.53,
-      "stop": 62.13,
-      "target": 45.33,
-      "leverage": 40,
-      "margin": 269.73,
-      "notional": 10789.2,
-      "qty": 190.86,
-      "openedAt": "2026-12-05T20:30:44.223Z",
-      "markPrice": 61.64,
-      "unrealizedPnl": -269.73,
-      "unrealizedPct": -100
     },
     {
       "id": "2026-12-06T12:30-TRXUSDT-short",
@@ -62,13 +45,13 @@
       "stop": 0.268,
       "target": 0.245,
       "leverage": 20,
-      "margin": 323.67,
-      "notional": 6473.4,
-      "qty": 24849.9,
+      "margin": 311.53,
+      "notional": 6230.6,
+      "qty": 23917.85,
       "openedAt": "2026-12-06T12:30:46.410Z",
-      "markPrice": 0.2628,
-      "unrealizedPnl": -57.15,
-      "unrealizedPct": -17.66
+      "markPrice": 0.2634,
+      "unrealizedPnl": -69.36,
+      "unrealizedPct": -22.26
     },
     {
       "id": "2026-12-06T14:00-NEARUSDT-short",
@@ -79,13 +62,13 @@
       "stop": 3.28,
       "target": 2.185,
       "leverage": 20,
-      "margin": 323.67,
-      "notional": 6473.4,
-      "qty": 2220.72,
+      "margin": 311.53,
+      "notional": 6230.6,
+      "qty": 2137.43,
       "openedAt": "2026-12-06T14:00:50.667Z",
-      "markPrice": 2.9701,
-      "unrealizedPnl": -122.36,
-      "unrealizedPct": -37.8
+      "markPrice": 3.0039,
+      "unrealizedPnl": -190.02,
+      "unrealizedPct": -61
     }
   ],
   "closed": [
@@ -9628,6 +9611,26 @@
       "pnl": -227.14,
       "pnlPct": -68.03,
       "closedAt": "2026-12-06T13:00:47.747Z"
+    },
+    {
+      "id": "2026-12-05T20:30-SOLUSDT-short",
+      "symbol": "SOL/USDT",
+      "dir": "short",
+      "grade": "A",
+      "entry": 56.53,
+      "stop": 62.13,
+      "target": 45.33,
+      "leverage": 40,
+      "margin": 269.73,
+      "notional": 10789.2,
+      "qty": 190.86,
+      "openedAt": "2026-12-05T20:30:44.223Z",
+      "exit": 62.13,
+      "status": "loss",
+      "resultR": -1,
+      "pnl": -269.73,
+      "pnlPct": -100,
+      "closedAt": "2026-12-06T16:30:35.857Z"
     }
   ],
   "equityCurve": [
@@ -11542,6 +11545,10 @@
     {
       "t": "2026-12-06T13:00:47.747Z",
       "balance": 7192.69
+    },
+    {
+      "t": "2026-12-06T16:30:35.857Z",
+      "balance": 6922.96
     }
   ]
 }
