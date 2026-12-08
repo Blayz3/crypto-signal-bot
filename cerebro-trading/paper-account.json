@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T20:30:58.656Z",
+  "updated": "2026-12-08T21:00:50.784Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -8,9 +8,9 @@
     "atOrAbove": 40
   },
   "balance": 5957.67,
-  "equity": 6142.99,
+  "equity": 6169.73,
   "realizedPnl": 4957.67,
-  "unrealizedPnl": 185.32,
+  "unrealizedPnl": 212.06,
   "stats": {
     "openCount": 6,
     "closedCount": 483,
@@ -32,7 +32,7 @@
       "notional": 0,
       "qty": 0,
       "openedAt": "2026-12-05T11:00:54.114Z",
-      "markPrice": 0.04822,
+      "markPrice": 0.0484,
       "unrealizedPnl": 0,
       "unrealizedPct": null
     },
@@ -49,9 +49,9 @@
       "notional": 5362,
       "qty": 1839.45,
       "openedAt": "2026-12-06T14:00:50.667Z",
-      "markPrice": 2.9772,
-      "unrealizedPnl": -114.41,
-      "unrealizedPct": -42.67
+      "markPrice": 2.9824,
+      "unrealizedPnl": -123.98,
+      "unrealizedPct": -46.24
     },
     {
       "id": "2026-12-06T19:00-TAOUSDT-short",
@@ -66,9 +66,9 @@
       "notional": 8936.4,
       "qty": 57.47,
       "openedAt": "2026-12-06T19:00:46.297Z",
-      "markPrice": 151.21,
-      "unrealizedPnl": 246.54,
-      "unrealizedPct": 110.35
+      "markPrice": 150.71,
+      "unrealizedPnl": 275.28,
+      "unrealizedPct": 123.22
     },
     {
       "id": "2026-12-06T20:00-UNIUSDT-short",
@@ -83,9 +83,9 @@
       "notional": 4468.2,
       "qty": 1105.39,
       "openedAt": "2026-12-06T20:00:47.530Z",
-      "markPrice": 3.8631,
-      "unrealizedPnl": 197.98,
-      "unrealizedPct": 88.62
+      "markPrice": 3.8752,
+      "unrealizedPnl": 184.6,
+      "unrealizedPct": 82.63
     },
     {
       "id": "2026-12-06T21:00-XRPUSDT-short",
@@ -100,9 +100,9 @@
       "notional": 4468.2,
       "qty": 5728.46,
       "openedAt": "2026-12-06T21:00:50.769Z",
-      "markPrice": 0.79323,
-      "unrealizedPnl": -75.79,
-      "unrealizedPct": -33.92
+      "markPrice": 0.79002,
+      "unrealizedPnl": -57.4,
+      "unrealizedPct": -25.69
     },
     {
       "id": "2026-12-07T01:59-LTCUSDT-short",
@@ -117,9 +117,9 @@
       "notional": 8936.4,
       "qty": 255.54,
       "openedAt": "2026-12-07T01:59:50.877Z",
-      "markPrice": 35.24,
-      "unrealizedPnl": -69,
-      "unrealizedPct": -30.88
+      "markPrice": 35.23,
+      "unrealizedPnl": -66.44,
+      "unrealizedPct": -29.74
     }
   ],
   "closed": [
