@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T20:01:04.523Z",
+  "updated": "2026-12-08T20:30:58.656Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -8,9 +8,9 @@
     "atOrAbove": 40
   },
   "balance": 5957.67,
-  "equity": 6142.19,
+  "equity": 6142.99,
   "realizedPnl": 4957.67,
-  "unrealizedPnl": 184.52,
+  "unrealizedPnl": 185.32,
   "stats": {
     "openCount": 6,
     "closedCount": 483,
@@ -32,7 +32,7 @@
       "notional": 0,
       "qty": 0,
       "openedAt": "2026-12-05T11:00:54.114Z",
-      "markPrice": 0.04846,
+      "markPrice": 0.04822,
       "unrealizedPnl": 0,
       "unrealizedPct": null
     },
@@ -49,9 +49,9 @@
       "notional": 5362,
       "qty": 1839.45,
       "openedAt": "2026-12-06T14:00:50.667Z",
-      "markPrice": 2.9547,
-      "unrealizedPnl": -73.03,
-      "unrealizedPct": -27.24
+      "markPrice": 2.9772,
+      "unrealizedPnl": -114.41,
+      "unrealizedPct": -42.67
     },
     {
       "id": "2026-12-06T19:00-TAOUSDT-short",
@@ -66,9 +66,9 @@
       "notional": 8936.4,
       "qty": 57.47,
       "openedAt": "2026-12-06T19:00:46.297Z",
-      "markPrice": 151.79,
-      "unrealizedPnl": 213.21,
-      "unrealizedPct": 95.43
+      "markPrice": 151.21,
+      "unrealizedPnl": 246.54,
+      "unrealizedPct": 110.35
     },
     {
       "id": "2026-12-06T20:00-UNIUSDT-short",
@@ -83,9 +83,9 @@
       "notional": 4468.2,
       "qty": 1105.39,
       "openedAt": "2026-12-06T20:00:47.530Z",
-      "markPrice": 3.8654,
-      "unrealizedPnl": 195.43,
-      "unrealizedPct": 87.48
+      "markPrice": 3.8631,
+      "unrealizedPnl": 197.98,
+      "unrealizedPct": 88.62
     },
     {
       "id": "2026-12-06T21:00-XRPUSDT-short",
@@ -100,9 +100,9 @@
       "notional": 4468.2,
       "qty": 5728.46,
       "openedAt": "2026-12-06T21:00:50.769Z",
-      "markPrice": 0.79433,
-      "unrealizedPnl": -82.09,
-      "unrealizedPct": -36.74
+      "markPrice": 0.79323,
+      "unrealizedPnl": -75.79,
+      "unrealizedPct": -33.92
     },
     {
       "id": "2026-12-07T01:59-LTCUSDT-short",
