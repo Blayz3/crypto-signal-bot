@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T18:00:55.507Z",
+  "updated": "2026-12-09T18:30:54.267Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -8,9 +8,9 @@
     "atOrAbove": 40
   },
   "balance": 5734.26,
-  "equity": 6189.06,
+  "equity": 5987.91,
   "realizedPnl": 4734.26,
-  "unrealizedPnl": 454.8,
+  "unrealizedPnl": 253.65,
   "stats": {
     "openCount": 5,
     "closedCount": 484,
@@ -32,7 +32,7 @@
       "notional": 0,
       "qty": 0,
       "openedAt": "2026-12-05T11:00:54.114Z",
-      "markPrice": 0.0482,
+      "markPrice": 0.04828,
       "unrealizedPnl": 0,
       "unrealizedPct": null
     },
@@ -49,9 +49,9 @@
       "notional": 5160.8,
       "qty": 1770.43,
       "openedAt": "2026-12-06T14:00:50.667Z",
-      "markPrice": 2.8134,
-      "unrealizedPnl": 179.88,
-      "unrealizedPct": 69.71
+      "markPrice": 2.8489,
+      "unrealizedPnl": 117.03,
+      "unrealizedPct": 45.35
     },
     {
       "id": "2026-12-06T19:00-TAOUSDT-short",
@@ -66,9 +66,9 @@
       "notional": 8601.2,
       "qty": 55.31,
       "openedAt": "2026-12-06T19:00:46.297Z",
-      "markPrice": 150.17,
-      "unrealizedPnl": 294.82,
-      "unrealizedPct": 137.11
+      "markPrice": 151.25,
+      "unrealizedPnl": 235.08,
+      "unrealizedPct": 109.32
     },
     {
       "id": "2026-12-06T20:00-UNIUSDT-short",
@@ -83,9 +83,9 @@
       "notional": 4300.6,
       "qty": 1063.93,
       "openedAt": "2026-12-06T20:00:47.530Z",
-      "markPrice": 3.9059,
-      "unrealizedPnl": 145.01,
-      "unrealizedPct": 67.44
+      "markPrice": 3.9401,
+      "unrealizedPnl": 108.63,
+      "unrealizedPct": 50.52
     },
     {
       "id": "2026-12-06T21:00-XRPUSDT-short",
@@ -100,9 +100,9 @@
       "notional": 4300.6,
       "qty": 5513.59,
       "openedAt": "2026-12-06T21:00:50.769Z",
-      "markPrice": 0.80991,
-      "unrealizedPnl": -164.91,
-      "unrealizedPct": -76.69
+      "markPrice": 0.81756,
+      "unrealizedPnl": -207.09,
+      "unrealizedPct": -96.31
     }
   ],
   "closed": [
