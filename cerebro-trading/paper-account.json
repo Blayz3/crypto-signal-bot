@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T11:30:51.444Z",
+  "updated": "2026-12-10T12:00:53.138Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -8,11 +8,11 @@
     "atOrAbove": 40
   },
   "balance": 5734.26,
-  "equity": 6262.67,
+  "equity": 6228.15,
   "realizedPnl": 4734.26,
-  "unrealizedPnl": 528.41,
+  "unrealizedPnl": 493.89,
   "stats": {
-    "openCount": 5,
+    "openCount": 6,
     "closedCount": 484,
     "wins": 166,
     "losses": 316,
@@ -32,7 +32,7 @@
       "notional": 0,
       "qty": 0,
       "openedAt": "2026-12-05T11:00:54.114Z",
-      "markPrice": 0.04808,
+      "markPrice": 0.04846,
       "unrealizedPnl": 0,
       "unrealizedPct": null
     },
@@ -49,9 +49,9 @@
       "notional": 5160.8,
       "qty": 1770.43,
       "openedAt": "2026-12-06T14:00:50.667Z",
-      "markPrice": 2.7811,
-      "unrealizedPnl": 237.06,
-      "unrealizedPct": 91.87
+      "markPrice": 2.7734,
+      "unrealizedPnl": 250.69,
+      "unrealizedPct": 97.15
     },
     {
       "id": "2026-12-06T19:00-TAOUSDT-short",
@@ -66,9 +66,9 @@
       "notional": 8601.2,
       "qty": 55.31,
       "openedAt": "2026-12-06T19:00:46.297Z",
-      "markPrice": 150.96,
-      "unrealizedPnl": 251.12,
-      "unrealizedPct": 116.78
+      "markPrice": 151.73,
+      "unrealizedPnl": 208.53,
+      "unrealizedPct": 96.98
     },
     {
       "id": "2026-12-06T20:00-UNIUSDT-short",
@@ -83,9 +83,9 @@
       "notional": 4300.6,
       "qty": 1063.93,
       "openedAt": "2026-12-06T20:00:47.530Z",
-      "markPrice": 3.8911,
-      "unrealizedPnl": 160.76,
-      "unrealizedPct": 74.76
+      "markPrice": 3.8906,
+      "unrealizedPnl": 161.29,
+      "unrealizedPct": 75.01
     },
     {
       "id": "2026-12-06T21:00-XRPUSDT-short",
@@ -100,9 +100,26 @@
       "notional": 4300.6,
       "qty": 5513.59,
       "openedAt": "2026-12-06T21:00:50.769Z",
-      "markPrice": 0.80186,
-      "unrealizedPnl": -120.53,
-      "unrealizedPct": -56.05
+      "markPrice": 0.80298,
+      "unrealizedPnl": -126.7,
+      "unrealizedPct": -58.92
+    },
+    {
+      "id": "2026-12-10T12:00-BNBUSDT-short",
+      "symbol": "BNB/USDT",
+      "dir": "short",
+      "grade": "A",
+      "entry": 447.02,
+      "stop": 448.87,
+      "target": 402.83,
+      "leverage": 40,
+      "margin": 215.03,
+      "notional": 8601.2,
+      "qty": 19.24,
+      "openedAt": "2026-12-10T12:00:51.258Z",
+      "markPrice": 447.016,
+      "unrealizedPnl": 0.08,
+      "unrealizedPct": 0.04
     }
   ],
   "closed": [
