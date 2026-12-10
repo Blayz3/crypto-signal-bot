@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T11:00:58.812Z",
+  "updated": "2026-12-10T11:28:31.139Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -8,9 +8,9 @@
     "atOrAbove": 40
   },
   "balance": 5734.26,
-  "equity": 6375.16,
+  "equity": 6271.62,
   "realizedPnl": 4734.26,
-  "unrealizedPnl": 640.9,
+  "unrealizedPnl": 537.36,
   "stats": {
     "openCount": 5,
     "closedCount": 484,
@@ -32,7 +32,7 @@
       "notional": 0,
       "qty": 0,
       "openedAt": "2026-12-05T11:00:54.114Z",
-      "markPrice": 0.048,
+      "markPrice": 0.04806,
       "unrealizedPnl": 0,
       "unrealizedPct": null
     },
@@ -49,9 +49,9 @@
       "notional": 5160.8,
       "qty": 1770.43,
       "openedAt": "2026-12-06T14:00:50.667Z",
-      "markPrice": 2.755,
-      "unrealizedPnl": 283.27,
-      "unrealizedPct": 109.78
+      "markPrice": 2.7769,
+      "unrealizedPnl": 244.5,
+      "unrealizedPct": 94.75
     },
     {
       "id": "2026-12-06T19:00-TAOUSDT-short",
@@ -66,9 +66,9 @@
       "notional": 8601.2,
       "qty": 55.31,
       "openedAt": "2026-12-06T19:00:46.297Z",
-      "markPrice": 150.15,
-      "unrealizedPnl": 295.93,
-      "unrealizedPct": 137.62
+      "markPrice": 150.99,
+      "unrealizedPnl": 249.46,
+      "unrealizedPct": 116.01
     },
     {
       "id": "2026-12-06T20:00-UNIUSDT-short",
@@ -83,9 +83,9 @@
       "notional": 4300.6,
       "qty": 1063.93,
       "openedAt": "2026-12-06T20:00:47.530Z",
-      "markPrice": 3.8816,
-      "unrealizedPnl": 170.87,
-      "unrealizedPct": 79.46
+      "markPrice": 3.8902,
+      "unrealizedPnl": 161.72,
+      "unrealizedPct": 75.21
     },
     {
       "id": "2026-12-06T21:00-XRPUSDT-short",
@@ -100,9 +100,9 @@
       "notional": 4300.6,
       "qty": 5513.59,
       "openedAt": "2026-12-06T21:00:50.769Z",
-      "markPrice": 0.7998,
-      "unrealizedPnl": -109.17,
-      "unrealizedPct": -50.77
+      "markPrice": 0.80146,
+      "unrealizedPnl": -118.32,
+      "unrealizedPct": -55.02
     }
   ],
   "closed": [
