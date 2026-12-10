@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T23:30:55.393Z",
+  "updated": "2026-12-10T00:00:54.585Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -8,9 +8,9 @@
     "atOrAbove": 40
   },
   "balance": 5734.26,
-  "equity": 6319.73,
+  "equity": 6135.97,
   "realizedPnl": 4734.26,
-  "unrealizedPnl": 585.47,
+  "unrealizedPnl": 401.71,
   "stats": {
     "openCount": 5,
     "closedCount": 484,
@@ -32,7 +32,7 @@
       "notional": 0,
       "qty": 0,
       "openedAt": "2026-12-05T11:00:54.114Z",
-      "markPrice": 0.0484,
+      "markPrice": 0.04885,
       "unrealizedPnl": 0,
       "unrealizedPct": null
     },
@@ -49,9 +49,9 @@
       "notional": 5160.8,
       "qty": 1770.43,
       "openedAt": "2026-12-06T14:00:50.667Z",
-      "markPrice": 2.7872,
-      "unrealizedPnl": 226.26,
-      "unrealizedPct": 87.68
+      "markPrice": 2.8066,
+      "unrealizedPnl": 191.91,
+      "unrealizedPct": 74.37
     },
     {
       "id": "2026-12-06T19:00-TAOUSDT-short",
@@ -66,9 +66,9 @@
       "notional": 8601.2,
       "qty": 55.31,
       "openedAt": "2026-12-06T19:00:46.297Z",
-      "markPrice": 148.07,
-      "unrealizedPnl": 410.98,
-      "unrealizedPct": 191.13
+      "markPrice": 150.15,
+      "unrealizedPnl": 295.93,
+      "unrealizedPct": 137.62
     },
     {
       "id": "2026-12-06T20:00-UNIUSDT-short",
@@ -83,9 +83,9 @@
       "notional": 4300.6,
       "qty": 1063.93,
       "openedAt": "2026-12-06T20:00:47.530Z",
-      "markPrice": 3.9186,
-      "unrealizedPnl": 131.5,
-      "unrealizedPct": 61.15
+      "markPrice": 3.9395,
+      "unrealizedPnl": 109.27,
+      "unrealizedPct": 50.82
     },
     {
       "id": "2026-12-06T21:00-XRPUSDT-short",
@@ -100,9 +100,9 @@
       "notional": 4300.6,
       "qty": 5513.59,
       "openedAt": "2026-12-06T21:00:50.769Z",
-      "markPrice": 0.81324,
-      "unrealizedPnl": -183.27,
-      "unrealizedPct": -85.23
+      "markPrice": 0.81544,
+      "unrealizedPnl": -195.4,
+      "unrealizedPct": -90.87
     }
   ],
   "closed": [
