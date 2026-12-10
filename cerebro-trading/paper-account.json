@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T19:01:07.438Z",
+  "updated": "2026-12-10T19:31:01.280Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -8,9 +8,9 @@
     "atOrAbove": 40
   },
   "balance": 5698.66,
-  "equity": 6716.09,
+  "equity": 6655.47,
   "realizedPnl": 4698.66,
-  "unrealizedPnl": 1017.43,
+  "unrealizedPnl": 956.81,
   "stats": {
     "openCount": 5,
     "closedCount": 485,
@@ -32,7 +32,7 @@
       "notional": 0,
       "qty": 0,
       "openedAt": "2026-12-05T11:00:54.114Z",
-      "markPrice": 0.04742,
+      "markPrice": 0.04732,
       "unrealizedPnl": 0,
       "unrealizedPct": null
     },
@@ -49,9 +49,9 @@
       "notional": 5128.8,
       "qty": 1759.45,
       "openedAt": "2026-12-06T14:00:50.667Z",
-      "markPrice": 2.6886,
-      "unrealizedPnl": 398.34,
-      "unrealizedPct": 155.33
+      "markPrice": 2.7103,
+      "unrealizedPnl": 360.16,
+      "unrealizedPct": 140.45
     },
     {
       "id": "2026-12-06T19:00-TAOUSDT-short",
@@ -66,9 +66,9 @@
       "notional": 8548,
       "qty": 54.97,
       "openedAt": "2026-12-06T19:00:46.297Z",
-      "markPrice": 146.81,
-      "unrealizedPnl": 477.7,
-      "unrealizedPct": 223.54
+      "markPrice": 147.16,
+      "unrealizedPnl": 458.46,
+      "unrealizedPct": 214.53
     },
     {
       "id": "2026-12-06T20:00-UNIUSDT-short",
@@ -83,9 +83,9 @@
       "notional": 4274,
       "qty": 1057.35,
       "openedAt": "2026-12-06T20:00:47.530Z",
-      "markPrice": 3.8282,
-      "unrealizedPnl": 226.27,
-      "unrealizedPct": 105.88
+      "markPrice": 3.826,
+      "unrealizedPnl": 228.6,
+      "unrealizedPct": 106.97
     },
     {
       "id": "2026-12-06T21:00-XRPUSDT-short",
@@ -100,9 +100,9 @@
       "notional": 4274,
       "qty": 5479.49,
       "openedAt": "2026-12-06T21:00:50.769Z",
-      "markPrice": 0.79549,
-      "unrealizedPnl": -84.88,
-      "unrealizedPct": -39.72
+      "markPrice": 0.7965,
+      "unrealizedPnl": -90.41,
+      "unrealizedPct": -42.31
     }
   ],
   "closed": [
