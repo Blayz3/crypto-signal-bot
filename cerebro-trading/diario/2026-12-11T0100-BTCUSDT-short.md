@@ -4,7 +4,7 @@ type: diario
 symbol: BTC/USDT
 action: short
 date: 2026-12-11T01:00:56.178Z
-status: open
+status: win
 orderType: limit
 setup: EMA bearish alignment short
 entry: 47530
@@ -12,7 +12,7 @@ stop: 48020
 target: 46350
 rr: 2.41
 confidence: 65
-result_r: 
+result_r: 1.2
 ---
 
 # BTC/USDT SHORT — 2026-12-11
