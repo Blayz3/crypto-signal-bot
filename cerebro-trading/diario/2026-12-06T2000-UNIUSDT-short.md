@@ -4,7 +4,7 @@ type: diario
 symbol: UNI/USDT
 action: short
 date: 2026-12-06T20:00:47.532Z
-status: open
+status: win
 orderType: market
 setup: short momentum continuation
 entry: 4.0422
@@ -12,7 +12,7 @@ stop: 4.19
 target: 3.7
 rr: 2.32
 confidence: 62
-result_r: 
+result_r: 1.16
 ---
 
 # UNI/USDT SHORT — 2026-12-06
