@@ -4,7 +4,7 @@ type: diario
 symbol: TAO/USDT
 action: short
 date: 2026-12-06T19:00:46.298Z
-status: open
+status: win
 orderType: limit
 setup: short momentum continuation
 entry: 155.5
@@ -12,7 +12,7 @@ stop: 161.28
 target: 142.56
 rr: 2.24
 confidence: 62
-result_r: 
+result_r: 1.12
 ---
 
 # TAO/USDT SHORT — 2026-12-06
