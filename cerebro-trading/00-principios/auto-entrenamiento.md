@@ -10,24 +10,21 @@ weight: high
 
 # Autoentrenamiento (aprendido de mis resultados)
 
-Generado el 2026-12-08 con los resultados REALES de la SEMANA (2026-12-01 → 2026-12-08, 17 trades, +7.1R).
+Generado el 2026-12-15 con los resultados REALES de la SEMANA (2026-12-08 → 2026-12-15, 5 trades, +0R).
 El bot se entrena solo CADA SEMANA: NO abandona los setups, los PERFECCIONA — prioriza lo que
 gana, exige la condición que faltó en lo que pierde, y sube la exigencia si no fue rentable.
 **Nivel de exigencia actual: 5/5.**
 
 ## ✅ Setups a PRIORIZAR (ganaron con datos reales)
-- short momentum continuation: 15 trades, +9.1R, WR 47% → más confianza
+- (aún sin setups ganadores con muestra suficiente — sigue recolectando)
 
 ## 🔧 Setups a AFINAR (perdieron — NO los abandones: exige la confluencia que faltó)
-- (ninguno con muestra suficiente esta semana)
+- short momentum continuation: 3 trades, -3R → tómalo solo con confluencia ≥6 (perfecciona la entrada), si no NONE
 
 ## 📝 Lecciones de las pérdidas de la semana
-- Causa:** el stop estaba demasiado ajustado respecto a la volatilidad (≈ 2 × ATR) y la entrada solo contaba con 3 factores de confluencia, por debajo del mínimo exigido de 5.   **Lección:** antes de operar, sitúa el stop al menos 2 × ATR del punto de entrada y exige una confluencia mínima de 5 factores (por ejemplo, ADX ≥ 35, ruptura
-- Causa: No se gestionó la posición; al alcanzar +1 R (y casi +2 R) el stop no se movió a break‑even ni se tomó parcial, permitiendo que la reversión borrara la ganancia.   Lección: Siempre asegura al menos 1 R de beneficio (stop a BE o parcial) tan pronto como el precio lo alcance y usa trailing para dejar correr los trades ganadores.
-- Causa:** El trade careció de confluencia crítica – faltó la confirmación
-- Causa:** Entré sin una confirmación de impulso real; el precio estaba en el POC y, aunque el ADX era alto, no hubo ruptura clara ni señal de fuerza, y el stop estaba demasiado cerca (≈ 1 ATR).   **Lección:** Solo abre cuando veas una ruptura o un pull‑back que confirme el momentum (candle de cierre por encima/por debajo del nivel clave y volumen respaldado) y coloca el stop al menos 2 × ATR para evitar ser sacado por un retroceso inmediato.
-- Causa:** el stop quedó dentro de una zona de ruido y no respetó la regla de 2×ATR, de modo que una mínima reversión activó la salida antes de que el impulso bajista se consolidara.   **Lección:** siempre sitúa el stop al menos 2×ATR fuera del nivel estructural y exige una conflu
-- Causa:** Entré sin la confluencia mínima requerida (faltó confirmación de ruptura estructural y nivel de liquidez) y coloqué el stop demasiado cerca, dentro de una zona de ruido, lo que permitió que el precio lo alcanzara antes de que el momentum se consolid
+- Causa:** Entré demasiado pronto, sin una ruptura clara de la estructura (cierre bajo la EMA 50) y con el stop apenas 1 × ATR por encima de ella, de modo que un rebote inmediato activó el stop antes de que el momentum bajista se consolidara.   **Lección:** Exige siempre
+- Causa:** Entré justo en la resistencia sin una confirmación clara de ruptura de estructura (ni vela bajista ni ADX ≥ 35) y con un stop demasiado ajustado, de modo que el supuesto momentum bajista no estaba realmente activo y el precio rebotó rápidamente.   **Lección:** Exige siempre una señal de ruptura de estructura o vela
+- Causa: Entré sin confirmar una ruptura clara del nPOC y con ADX apenas por encima del umbral (≈25), lo que dejó la posición
 
 **Regla para el bot:** Aplica lo aprendido de MIS resultados: prioriza los setups ganadores con más confianza; los que perdieron NO se abandonan — exígeles confluencia ≥6 y la condición que faltó según las lecciones. Confluencia mínima de 5 factores en CUALQUIER trade (nivel de exigencia 5/5). Objetivo: PERFECCIONAR los setups semana a semana para perder menos de lo evitable; ante la duda, NONE.
 
