@@ -4,7 +4,7 @@ type: diario
 symbol: ETH/USDT
 action: short
 date: 2026-12-16T14:03:43.219Z
-status: open
+status: win
 orderType: market
 setup: short momentum continuation
 entry: 1369
@@ -12,7 +12,7 @@ stop: 1385
 target: 1335
 rr: 2.13
 confidence: 86
-result_r: 
+result_r: 1.06
 ---
 
 # ETH/USDT SHORT — 2026-12-16
