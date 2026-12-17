@@ -4,7 +4,7 @@ type: diario
 symbol: AAVE/USDT
 action: long
 date: 2026-12-17T20:01:12.977Z
-status: open
+status: loss
 orderType: limit
 setup: EMAs alineadas + MACD positivo + ADX fuerte
 entry: 94
@@ -12,7 +12,7 @@ stop: 92.8
 target: 97
 rr: 2.5
 confidence: 62
-result_r: 
+result_r: -1
 ---
 
 # AAVE/USDT LONG — 2026-12-17
