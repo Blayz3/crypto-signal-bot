@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T08:30:46.218Z",
+  "updated": "2026-12-19T09:00:57.630Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -8,9 +8,9 @@
     "atOrAbove": 40
   },
   "balance": 5784.98,
-  "equity": 6861.65,
+  "equity": 6860.96,
   "realizedPnl": 4784.98,
-  "unrealizedPnl": 1076.67,
+  "unrealizedPnl": 1075.98,
   "stats": {
     "openCount": 5,
     "closedCount": 514,
@@ -32,9 +32,9 @@
       "notional": 5206.4,
       "qty": 1786.07,
       "openedAt": "2026-12-06T14:00:50.667Z",
-      "markPrice": 2.4431,
-      "unrealizedPnl": 842.85,
-      "unrealizedPct": 323.77
+      "markPrice": 2.4386,
+      "unrealizedPnl": 850.88,
+      "unrealizedPct": 326.86
     },
     {
       "id": "2026-12-06T21:00-XRPUSDT-short",
@@ -49,9 +49,9 @@
       "notional": 4338.8,
       "qty": 5562.56,
       "openedAt": "2026-12-06T21:00:50.769Z",
-      "markPrice": 0.80261,
-      "unrealizedPnl": -125.77,
-      "unrealizedPct": -57.97
+      "markPrice": 0.79812,
+      "unrealizedPnl": -100.79,
+      "unrealizedPct": -46.46
     },
     {
       "id": "2026-12-11T11:01-DOGEUSDT-short",
@@ -66,7 +66,7 @@
       "notional": 4338.8,
       "qty": 91343.16,
       "openedAt": "2026-12-11T11:01:07.937Z",
-      "markPrice": 0.05034,
+      "markPrice": 0.05022,
       "unrealizedPnl": -216.94,
       "unrealizedPct": -100
     },
@@ -83,9 +83,9 @@
       "notional": 8677.6,
       "qty": 12.06,
       "openedAt": "2026-12-11T12:30:46.525Z",
-      "markPrice": 684.296,
-      "unrealizedPnl": 426.65,
-      "unrealizedPct": 196.67
+      "markPrice": 685.782,
+      "unrealizedPnl": 408.73,
+      "unrealizedPct": 188.41
     },
     {
       "id": "2026-12-19T00:30-ADAUSDT-long",
@@ -100,9 +100,9 @@
       "notional": 5206.4,
       "qty": 39442.42,
       "openedAt": "2026-12-19T00:30:50.131Z",
-      "markPrice": 0.1358,
-      "unrealizedPnl": 149.88,
-      "unrealizedPct": 57.58
+      "markPrice": 0.1354,
+      "unrealizedPnl": 134.1,
+      "unrealizedPct": 51.51
     }
   ],
   "closed": [
