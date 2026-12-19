@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T10:30:44.923Z",
+  "updated": "2026-12-19T11:01:02.490Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -8,11 +8,11 @@
     "atOrAbove": 40
   },
   "balance": 5784.98,
-  "equity": 7025.91,
+  "equity": 7084.78,
   "realizedPnl": 4784.98,
-  "unrealizedPnl": 1240.93,
+  "unrealizedPnl": 1299.8,
   "stats": {
-    "openCount": 5,
+    "openCount": 7,
     "closedCount": 514,
     "wins": 175,
     "losses": 335,
@@ -32,9 +32,9 @@
       "notional": 5206.4,
       "qty": 1786.07,
       "openedAt": "2026-12-06T14:00:50.667Z",
-      "markPrice": 2.4135,
-      "unrealizedPnl": 895.72,
-      "unrealizedPct": 344.08
+      "markPrice": 2.4148,
+      "unrealizedPnl": 893.39,
+      "unrealizedPct": 343.19
     },
     {
       "id": "2026-12-06T21:00-XRPUSDT-short",
@@ -49,9 +49,9 @@
       "notional": 4338.8,
       "qty": 5562.56,
       "openedAt": "2026-12-06T21:00:50.769Z",
-      "markPrice": 0.79668,
-      "unrealizedPnl": -92.78,
-      "unrealizedPct": -42.77
+      "markPrice": 0.7982,
+      "unrealizedPnl": -101.24,
+      "unrealizedPct": -46.67
     },
     {
       "id": "2026-12-11T11:01-DOGEUSDT-short",
@@ -66,7 +66,7 @@
       "notional": 4338.8,
       "qty": 91343.16,
       "openedAt": "2026-12-11T11:01:07.937Z",
-      "markPrice": 0.05039,
+      "markPrice": 0.05044,
       "unrealizedPnl": -216.94,
       "unrealizedPct": -100
     },
@@ -83,9 +83,9 @@
       "notional": 8677.6,
       "qty": 12.06,
       "openedAt": "2026-12-11T12:30:46.525Z",
-      "markPrice": 676.812,
-      "unrealizedPnl": 516.88,
-      "unrealizedPct": 238.26
+      "markPrice": 677.65,
+      "unrealizedPnl": 506.78,
+      "unrealizedPct": 233.6
     },
     {
       "id": "2026-12-19T00:30-ADAUSDT-long",
@@ -100,9 +100,43 @@
       "notional": 5206.4,
       "qty": 39442.42,
       "openedAt": "2026-12-19T00:30:50.131Z",
-      "markPrice": 0.1355,
-      "unrealizedPnl": 138.05,
-      "unrealizedPct": 53.03
+      "markPrice": 0.1356,
+      "unrealizedPnl": 141.99,
+      "unrealizedPct": 54.54
+    },
+    {
+      "id": "2026-12-19T11:01-HYPEUSDT-long",
+      "symbol": "HYPE/USDT",
+      "dir": "long",
+      "grade": "A",
+      "entry": 66.25,
+      "stop": 64.95,
+      "target": 70.15,
+      "leverage": 40,
+      "margin": 216.94,
+      "notional": 8677.6,
+      "qty": 130.98,
+      "openedAt": "2026-12-19T11:01:00.670Z",
+      "markPrice": 66.499,
+      "unrealizedPnl": 32.61,
+      "unrealizedPct": 15.03
+    },
+    {
+      "id": "2026-12-19T11:01-AAVEUSDT-long",
+      "symbol": "AAVE/USDT",
+      "dir": "long",
+      "grade": "A",
+      "entry": 96.2,
+      "stop": 94.1,
+      "target": 100.5,
+      "leverage": 40,
+      "margin": 216.94,
+      "notional": 8677.6,
+      "qty": 90.2,
+      "openedAt": "2026-12-19T11:01:01.208Z",
+      "markPrice": 96.679,
+      "unrealizedPnl": 43.21,
+      "unrealizedPct": 19.92
     }
   ],
   "closed": [
