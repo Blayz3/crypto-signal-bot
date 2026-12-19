@@ -4,7 +4,7 @@ type: diario
 symbol: SOL/USDT
 action: short
 date: 2026-12-10T21:01:02.052Z
-status: open
+status: win
 orderType: market
 setup: short momentum continuation
 entry: 58.79
@@ -12,7 +12,7 @@ stop: 60.5
 target: 53.79
 rr: 2.92
 confidence: 60
-result_r: 
+result_r: 1.46
 ---
 
 # SOL/USDT SHORT — 2026-12-10
