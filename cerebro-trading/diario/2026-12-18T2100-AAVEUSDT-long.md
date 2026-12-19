@@ -4,7 +4,7 @@ type: diario
 symbol: AAVE/USDT
 action: long
 date: 2026-12-18T21:00:55.795Z
-status: open
+status: win
 orderType: limit
 setup: EMA bullish continuation
 entry: 94.2
@@ -12,7 +12,7 @@ stop: 93.1
 target: 96.6
 rr: 2.18
 confidence: 65
-result_r: 
+result_r: 3.27
 ---
 
 # AAVE/USDT LONG — 2026-12-18
