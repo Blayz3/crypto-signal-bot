@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T06:30:40.924Z",
+  "updated": "2026-12-20T07:00:40.138Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -8,9 +8,9 @@
     "atOrAbove": 40
   },
   "balance": 5345.47,
-  "equity": 6595.93,
+  "equity": 6584.44,
   "realizedPnl": 4345.47,
-  "unrealizedPnl": 1250.46,
+  "unrealizedPnl": 1238.97,
   "stats": {
     "openCount": 7,
     "closedCount": 518,
@@ -32,9 +32,9 @@
       "notional": 4811,
       "qty": 1650.43,
       "openedAt": "2026-12-06T14:00:50.667Z",
-      "markPrice": 2.392,
-      "unrealizedPnl": 863.17,
-      "unrealizedPct": 358.83
+      "markPrice": 2.3841,
+      "unrealizedPnl": 876.21,
+      "unrealizedPct": 364.25
     },
     {
       "id": "2026-12-06T21:00-XRPUSDT-short",
@@ -49,9 +49,9 @@
       "notional": 4009.2,
       "qty": 5140,
       "openedAt": "2026-12-06T21:00:50.769Z",
-      "markPrice": 0.78417,
-      "unrealizedPnl": -21.43,
-      "unrealizedPct": -10.69
+      "markPrice": 0.78151,
+      "unrealizedPnl": -7.76,
+      "unrealizedPct": -3.87
     },
     {
       "id": "2026-12-11T12:30-ZECUSDT-short",
@@ -66,9 +66,9 @@
       "notional": 8018.4,
       "qty": 11.14,
       "openedAt": "2026-12-11T12:30:46.525Z",
-      "markPrice": 671.257,
-      "unrealizedPnl": 539.51,
-      "unrealizedPct": 269.14
+      "markPrice": 668.979,
+      "unrealizedPnl": 564.89,
+      "unrealizedPct": 281.8
     },
     {
       "id": "2026-12-19T11:01-HYPEUSDT-long",
@@ -83,9 +83,9 @@
       "notional": 8018.4,
       "qty": 121.03,
       "openedAt": "2026-12-19T11:01:00.670Z",
-      "markPrice": 66.347,
-      "unrealizedPnl": 11.74,
-      "unrealizedPct": 5.86
+      "markPrice": 66.267,
+      "unrealizedPnl": 2.06,
+      "unrealizedPct": 1.03
     },
     {
       "id": "2026-12-19T11:01-AAVEUSDT-long",
@@ -100,9 +100,9 @@
       "notional": 8018.4,
       "qty": 83.35,
       "openedAt": "2026-12-19T11:01:01.208Z",
-      "markPrice": 95.536,
-      "unrealizedPnl": -55.35,
-      "unrealizedPct": -27.61
+      "markPrice": 95.379,
+      "unrealizedPnl": -68.43,
+      "unrealizedPct": -34.14
     },
     {
       "id": "2026-12-19T16:00-LTCUSDT-long",
@@ -117,9 +117,9 @@
       "notional": 9622,
       "qty": 225.34,
       "openedAt": "2026-12-19T16:00:59.131Z",
-      "markPrice": 42.58,
-      "unrealizedPnl": -27.04,
-      "unrealizedPct": -11.24
+      "markPrice": 42.47,
+      "unrealizedPnl": -51.83,
+      "unrealizedPct": -21.55
     },
     {
       "id": "2026-12-19T21:30-SOLUSDT-long",
@@ -134,9 +134,9 @@
       "notional": 8018.4,
       "qty": 133.64,
       "openedAt": "2026-12-19T21:30:47.226Z",
-      "markPrice": 59.55,
-      "unrealizedPnl": -60.14,
-      "unrealizedPct": -30
+      "markPrice": 59.43,
+      "unrealizedPnl": -76.17,
+      "unrealizedPct": -38
     }
   ],
   "closed": [
