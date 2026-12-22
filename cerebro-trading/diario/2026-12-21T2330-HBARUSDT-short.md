@@ -4,7 +4,7 @@ type: diario
 symbol: HBAR/USDT
 action: short
 date: 2026-12-21T23:30:48.805Z
-status: open
+status: win
 orderType: limit
 setup: short momentum continuation
 entry: 0.0502
@@ -12,7 +12,7 @@ stop: 0.0508
 target: 0.0488
 rr: 2.33
 confidence: 62
-result_r: 
+result_r: 3.5
 ---
 
 # HBAR/USDT SHORT — 2026-12-21
