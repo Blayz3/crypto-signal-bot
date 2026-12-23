@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T02:00:55.192Z",
+  "updated": "2026-12-23T02:30:55.894Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -8,9 +8,9 @@
     "atOrAbove": 40
   },
   "balance": 4475.3,
-  "equity": 5943.23,
+  "equity": 5959.8,
   "realizedPnl": 3475.3,
-  "unrealizedPnl": 1467.93,
+  "unrealizedPnl": 1484.5,
   "stats": {
     "openCount": 5,
     "closedCount": 527,
@@ -32,9 +32,9 @@
       "notional": 4027.8,
       "qty": 1381.75,
       "openedAt": "2026-12-06T14:00:50.667Z",
-      "markPrice": 2.1756,
-      "unrealizedPnl": 1021.67,
-      "unrealizedPct": 507.31
+      "markPrice": 2.143,
+      "unrealizedPnl": 1066.71,
+      "unrealizedPct": 529.67
     },
     {
       "id": "2026-12-06T21:00-XRPUSDT-short",
@@ -49,9 +49,9 @@
       "notional": 3356.4,
       "qty": 4303.08,
       "openedAt": "2026-12-06T21:00:50.769Z",
-      "markPrice": 0.76965,
-      "unrealizedPnl": 44.54,
-      "unrealizedPct": 26.54
+      "markPrice": 0.76228,
+      "unrealizedPnl": 76.25,
+      "unrealizedPct": 45.44
     },
     {
       "id": "2026-12-21T11:30-LTCUSDT-long",
@@ -66,9 +66,9 @@
       "notional": 6712.8,
       "qty": 171.24,
       "openedAt": "2026-12-21T11:30:57.305Z",
-      "markPrice": 41.36,
-      "unrealizedPnl": 369.89,
-      "unrealizedPct": 220.41
+      "markPrice": 41.23,
+      "unrealizedPnl": 347.63,
+      "unrealizedPct": 207.14
     },
     {
       "id": "2026-12-22T22:30-HBARUSDT-short",
@@ -83,9 +83,9 @@
       "notional": 4027.8,
       "qty": 85880.6,
       "openedAt": "2026-12-22T22:30:50.627Z",
-      "markPrice": 0.04575,
-      "unrealizedPnl": 98.76,
-      "unrealizedPct": 49.04
+      "markPrice": 0.04533,
+      "unrealizedPnl": 134.83,
+      "unrealizedPct": 66.95
     },
     {
       "id": "2026-12-23T00:01-HYPEUSDT-long",
@@ -100,9 +100,9 @@
       "notional": 6712.8,
       "qty": 99.45,
       "openedAt": "2026-12-23T00:01:04.795Z",
-      "markPrice": 66.827,
-      "unrealizedPnl": -66.93,
-      "unrealizedPct": -39.88
+      "markPrice": 66.083,
+      "unrealizedPnl": -140.92,
+      "unrealizedPct": -83.97
     }
   ],
   "closed": [
