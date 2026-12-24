@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T19:00:54.423Z",
+  "updated": "2026-12-24T19:31:00.826Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -8,11 +8,11 @@
     "atOrAbove": 40
   },
   "balance": 3840.57,
-  "equity": 5016.29,
+  "equity": 5017.81,
   "realizedPnl": 2840.57,
-  "unrealizedPnl": 1175.72,
+  "unrealizedPnl": 1177.24,
   "stats": {
-    "openCount": 3,
+    "openCount": 4,
     "closedCount": 533,
     "wins": 177,
     "losses": 352,
@@ -32,9 +32,9 @@
       "notional": 3456.6,
       "qty": 1185.8,
       "openedAt": "2026-12-06T14:00:50.667Z",
-      "markPrice": 2.2007,
-      "unrealizedPnl": 847.02,
-      "unrealizedPct": 490.09
+      "markPrice": 2.1779,
+      "unrealizedPnl": 874.05,
+      "unrealizedPct": 505.73
     },
     {
       "id": "2026-12-06T21:00-XRPUSDT-short",
@@ -49,9 +49,9 @@
       "notional": 2880.4,
       "qty": 3692.82,
       "openedAt": "2026-12-06T21:00:50.769Z",
-      "markPrice": 0.80202,
-      "unrealizedPnl": -81.32,
-      "unrealizedPct": -56.46
+      "markPrice": 0.795,
+      "unrealizedPnl": -55.39,
+      "unrealizedPct": -38.46
     },
     {
       "id": "2026-12-21T11:30-LTCUSDT-long",
@@ -66,9 +66,26 @@
       "notional": 5760.8,
       "qty": 146.96,
       "openedAt": "2026-12-21T11:30:57.305Z",
-      "markPrice": 41.99,
-      "unrealizedPnl": 410.02,
-      "unrealizedPct": 284.7
+      "markPrice": 41.64,
+      "unrealizedPnl": 358.58,
+      "unrealizedPct": 248.98
+    },
+    {
+      "id": "2026-12-24T19:30-AAVEUSDT-long",
+      "symbol": "AAVE/USDT",
+      "dir": "long",
+      "grade": "A",
+      "entry": 93.46,
+      "stop": 92.29,
+      "target": 95.8,
+      "leverage": 40,
+      "margin": 144.02,
+      "notional": 5760.8,
+      "qty": 61.64,
+      "openedAt": "2026-12-24T19:30:59.015Z",
+      "markPrice": 93.46,
+      "unrealizedPnl": 0,
+      "unrealizedPct": 0
     }
   ],
   "closed": [
