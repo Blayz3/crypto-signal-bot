@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T18:00:51.457Z",
+  "updated": "2026-12-24T18:31:00.728Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -7,16 +7,16 @@
     "below": 20,
     "atOrAbove": 40
   },
-  "balance": 3990.2,
-  "equity": 5478.29,
-  "realizedPnl": 2990.2,
-  "unrealizedPnl": 1488.09,
+  "balance": 3840.57,
+  "equity": 5011.69,
+  "realizedPnl": 2840.57,
+  "unrealizedPnl": 1171.12,
   "stats": {
-    "openCount": 4,
-    "closedCount": 532,
+    "openCount": 3,
+    "closedCount": 533,
     "wins": 177,
-    "losses": 351,
-    "winRate": 33.27
+    "losses": 352,
+    "winRate": 33.21
   },
   "open": [
     {
@@ -28,13 +28,13 @@
       "stop": 3.28,
       "target": 2.185,
       "leverage": 20,
-      "margin": 179.56,
-      "notional": 3591.2,
-      "qty": 1231.97,
+      "margin": 172.83,
+      "notional": 3456.6,
+      "qty": 1185.8,
       "openedAt": "2026-12-06T14:00:50.667Z",
-      "markPrice": 2.2397,
-      "unrealizedPnl": 831.95,
-      "unrealizedPct": 463.33
+      "markPrice": 2.2058,
+      "unrealizedPnl": 840.97,
+      "unrealizedPct": 486.59
     },
     {
       "id": "2026-12-06T21:00-XRPUSDT-short",
@@ -45,13 +45,13 @@
       "stop": 0.838,
       "target": 0.7,
       "leverage": 20,
-      "margin": 149.63,
-      "notional": 2992.6,
-      "qty": 3836.67,
+      "margin": 144.02,
+      "notional": 2880.4,
+      "qty": 3692.82,
       "openedAt": "2026-12-06T21:00:50.769Z",
-      "markPrice": 0.81576,
-      "unrealizedPnl": -137.2,
-      "unrealizedPct": -91.69
+      "markPrice": 0.8068,
+      "unrealizedPnl": -98.97,
+      "unrealizedPct": -68.72
     },
     {
       "id": "2026-12-21T11:30-LTCUSDT-long",
@@ -62,30 +62,13 @@
       "stop": 37.8,
       "target": 42.2,
       "leverage": 40,
-      "margin": 149.63,
-      "notional": 5985.2,
-      "qty": 152.68,
+      "margin": 144.02,
+      "notional": 5760.8,
+      "qty": 146.96,
       "openedAt": "2026-12-21T11:30:57.305Z",
-      "markPrice": 42.19,
-      "unrealizedPnl": 456.52,
-      "unrealizedPct": 305.1
-    },
-    {
-      "id": "2026-12-24T11:30-ZECUSDT-long",
-      "symbol": "ZEC/USDT",
-      "dir": "long",
-      "grade": "A",
-      "entry": 738,
-      "stop": 718,
-      "target": 798,
-      "leverage": 40,
-      "margin": 149.63,
-      "notional": 5985.2,
-      "qty": 8.11,
-      "openedAt": "2026-12-24T11:30:51.855Z",
-      "markPrice": 779.531,
-      "unrealizedPnl": 336.82,
-      "unrealizedPct": 225.1
+      "markPrice": 42.12,
+      "unrealizedPnl": 429.12,
+      "unrealizedPct": 297.96
     }
   ],
   "closed": [
@@ -10728,6 +10711,26 @@
       "pnl": -188.02,
       "pnlPct": -100,
       "closedAt": "2026-12-24T09:00:46.580Z"
+    },
+    {
+      "id": "2026-12-24T11:30-ZECUSDT-long",
+      "symbol": "ZEC/USDT",
+      "dir": "long",
+      "grade": "A",
+      "entry": 738,
+      "stop": 718,
+      "target": 798,
+      "leverage": 40,
+      "margin": 149.63,
+      "notional": 5985.2,
+      "qty": 8.11,
+      "openedAt": "2026-12-24T11:30:51.855Z",
+      "exit": 718,
+      "status": "loss",
+      "resultR": -1,
+      "pnl": -149.63,
+      "pnlPct": -100,
+      "closedAt": "2026-12-24T18:30:45.608Z"
     }
   ],
   "equityCurve": [
@@ -12862,6 +12865,10 @@
     {
       "t": "2026-12-24T09:00:46.580Z",
       "balance": 3990.2
+    },
+    {
+      "t": "2026-12-24T18:30:45.608Z",
+      "balance": 3840.57
     }
   ]
 }
