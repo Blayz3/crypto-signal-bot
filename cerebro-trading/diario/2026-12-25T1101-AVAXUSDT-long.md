@@ -4,7 +4,7 @@ type: diario
 symbol: AVAX/USDT
 action: long
 date: 2026-12-25T11:01:14.271Z
-status: open
+status: loss
 orderType: limit
 setup: EMA bullish continuation with ADX momentum
 entry: 6.045
@@ -12,7 +12,7 @@ stop: 6.004
 target: 6.15
 rr: 2.56
 confidence: 80
-result_r: 
+result_r: -1
 ---
 
 # AVAX/USDT LONG — 2026-12-25
