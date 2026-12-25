@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T10:00:50.020Z",
+  "updated": "2026-12-25T10:30:49.573Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -8,9 +8,9 @@
     "atOrAbove": 40
   },
   "balance": 3768.45,
-  "equity": 5090.74,
+  "equity": 5162.89,
   "realizedPnl": 2768.45,
-  "unrealizedPnl": 1322.29,
+  "unrealizedPnl": 1394.44,
   "stats": {
     "openCount": 5,
     "closedCount": 534,
@@ -32,9 +32,9 @@
       "notional": 3391.6,
       "qty": 1163.5,
       "openedAt": "2026-12-06T14:00:50.667Z",
-      "markPrice": 2.2808,
-      "unrealizedPnl": 737.89,
-      "unrealizedPct": 435.13
+      "markPrice": 2.2842,
+      "unrealizedPnl": 733.94,
+      "unrealizedPct": 432.8
     },
     {
       "id": "2026-12-06T21:00-XRPUSDT-short",
@@ -49,7 +49,7 @@
       "notional": 2826.4,
       "qty": 3623.59,
       "openedAt": "2026-12-06T21:00:50.769Z",
-      "markPrice": 0.81988,
+      "markPrice": 0.8262,
       "unrealizedPnl": -141.32,
       "unrealizedPct": -100
     },
@@ -66,9 +66,9 @@
       "notional": 5652.8,
       "qty": 144.2,
       "openedAt": "2026-12-21T11:30:57.305Z",
-      "markPrice": 42.41,
-      "unrealizedPnl": 462.9,
-      "unrealizedPct": 327.55
+      "markPrice": 42.65,
+      "unrealizedPnl": 497.5,
+      "unrealizedPct": 352.04
     },
     {
       "id": "2026-12-25T00:30-SOLUSDT-long",
@@ -83,9 +83,9 @@
       "notional": 5652.8,
       "qty": 92.9,
       "openedAt": "2026-12-25T00:30:49.968Z",
-      "markPrice": 62.08,
-      "unrealizedPnl": 114.26,
-      "unrealizedPct": 80.85
+      "markPrice": 62.4,
+      "unrealizedPnl": 143.99,
+      "unrealizedPct": 101.89
     },
     {
       "id": "2026-12-25T01:00-BTCUSDT-long",
@@ -100,9 +100,9 @@
       "notional": 5652.8,
       "qty": 0.12,
       "openedAt": "2026-12-25T01:00:54.581Z",
-      "markPrice": 50339.1,
-      "unrealizedPnl": 148.56,
-      "unrealizedPct": 105.12
+      "markPrice": 50441.2,
+      "unrealizedPnl": 160.33,
+      "unrealizedPct": 113.45
     }
   ],
   "closed": [
