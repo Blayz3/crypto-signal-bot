@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T00:00:54.519Z",
+  "updated": "2026-12-25T00:30:51.294Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -8,11 +8,11 @@
     "atOrAbove": 40
   },
   "balance": 3768.45,
-  "equity": 4906.02,
+  "equity": 4932.21,
   "realizedPnl": 2768.45,
-  "unrealizedPnl": 1137.57,
+  "unrealizedPnl": 1163.76,
   "stats": {
-    "openCount": 3,
+    "openCount": 4,
     "closedCount": 534,
     "wins": 177,
     "losses": 353,
@@ -32,9 +32,9 @@
       "notional": 3391.6,
       "qty": 1163.5,
       "openedAt": "2026-12-06T14:00:50.667Z",
-      "markPrice": 2.2463,
-      "unrealizedPnl": 778.03,
-      "unrealizedPct": 458.8
+      "markPrice": 2.245,
+      "unrealizedPnl": 779.54,
+      "unrealizedPct": 459.69
     },
     {
       "id": "2026-12-06T21:00-XRPUSDT-short",
@@ -49,9 +49,9 @@
       "notional": 2826.4,
       "qty": 3623.59,
       "openedAt": "2026-12-06T21:00:50.769Z",
-      "markPrice": 0.81131,
-      "unrealizedPnl": -113.45,
-      "unrealizedPct": -80.28
+      "markPrice": 0.80807,
+      "unrealizedPnl": -101.71,
+      "unrealizedPct": -71.97
     },
     {
       "id": "2026-12-21T11:30-LTCUSDT-long",
@@ -66,9 +66,26 @@
       "notional": 5652.8,
       "qty": 144.2,
       "openedAt": "2026-12-21T11:30:57.305Z",
-      "markPrice": 42.48,
-      "unrealizedPnl": 472.99,
-      "unrealizedPct": 334.69
+      "markPrice": 42.37,
+      "unrealizedPnl": 457.13,
+      "unrealizedPct": 323.47
+    },
+    {
+      "id": "2026-12-25T00:30-SOLUSDT-long",
+      "symbol": "SOL/USDT",
+      "dir": "long",
+      "grade": "A",
+      "entry": 60.85,
+      "stop": 60.25,
+      "target": 62.4,
+      "leverage": 40,
+      "margin": 141.32,
+      "notional": 5652.8,
+      "qty": 92.9,
+      "openedAt": "2026-12-25T00:30:49.968Z",
+      "markPrice": 61.16,
+      "unrealizedPnl": 28.8,
+      "unrealizedPct": 20.38
     }
   ],
   "closed": [
