@@ -4,7 +4,7 @@ type: diario
 symbol: ATOM/USDT
 action: short
 date: 2026-12-27T17:01:03.497Z
-status: open
+status: win
 orderType: market
 setup: short momentum continuation
 entry: 0.9359
@@ -12,7 +12,7 @@ stop: 0.95
 target: 0.9
 rr: 2.55
 confidence: 86
-result_r: 
+result_r: 1.27
 ---
 
 # ATOM/USDT SHORT — 2026-12-27
