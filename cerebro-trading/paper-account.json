@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T03:31:37.434Z",
+  "updated": "2026-12-29T04:00:54.176Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -7,16 +7,16 @@
     "below": 20,
     "atOrAbove": 40
   },
-  "balance": 3821.95,
-  "equity": 4817.96,
-  "realizedPnl": 2821.95,
-  "unrealizedPnl": 996.01,
+  "balance": 3711.86,
+  "equity": 4724.01,
+  "realizedPnl": 2711.86,
+  "unrealizedPnl": 1012.15,
   "stats": {
-    "openCount": 6,
-    "closedCount": 548,
+    "openCount": 4,
+    "closedCount": 550,
     "wins": 183,
-    "losses": 361,
-    "winRate": 33.39
+    "losses": 363,
+    "winRate": 33.27
   },
   "open": [
     {
@@ -28,13 +28,13 @@
       "stop": 3.28,
       "target": 2.185,
       "leverage": 20,
-      "margin": 171.99,
-      "notional": 3439.8,
-      "qty": 1180.03,
+      "margin": 167.03,
+      "notional": 3340.6,
+      "qty": 1146,
       "openedAt": "2026-12-06T14:00:50.667Z",
-      "markPrice": 2.2335,
-      "unrealizedPnl": 804.19,
-      "unrealizedPct": 467.58
+      "markPrice": 2.253,
+      "unrealizedPnl": 758.65,
+      "unrealizedPct": 454.2
     },
     {
       "id": "2026-12-06T21:00-XRPUSDT-short",
@@ -45,13 +45,13 @@
       "stop": 0.838,
       "target": 0.7,
       "leverage": 20,
-      "margin": 143.32,
-      "notional": 2866.4,
-      "qty": 3674.87,
+      "margin": 139.19,
+      "notional": 2783.8,
+      "qty": 3568.97,
       "openedAt": "2026-12-06T21:00:50.769Z",
-      "markPrice": 0.77165,
-      "unrealizedPnl": 30.69,
-      "unrealizedPct": 21.41
+      "markPrice": 0.77213,
+      "unrealizedPnl": 28.09,
+      "unrealizedPct": 20.18
     },
     {
       "id": "2026-12-25T13:30-ZECUSDT-long",
@@ -62,13 +62,13 @@
       "stop": 757,
       "target": 872,
       "leverage": 40,
-      "margin": 143.32,
-      "notional": 5732.8,
-      "qty": 7.26,
+      "margin": 139.19,
+      "notional": 5567.6,
+      "qty": 7.05,
       "openedAt": "2026-12-25T13:30:50.770Z",
-      "markPrice": 824.346,
-      "unrealizedPnl": 249.24,
-      "unrealizedPct": 173.9
+      "markPrice": 827,
+      "unrealizedPnl": 260.76,
+      "unrealizedPct": 187.34
     },
     {
       "id": "2026-12-28T11:31-ATOMUSDT-short",
@@ -79,47 +79,13 @@
       "stop": 0.9549,
       "target": 0.8115,
       "leverage": 20,
-      "margin": 171.99,
-      "notional": 3439.8,
-      "qty": 3792.08,
+      "margin": 167.03,
+      "notional": 3340.6,
+      "qty": 3682.73,
       "openedAt": "2026-12-28T11:31:01.608Z",
-      "markPrice": 0.9126,
-      "unrealizedPnl": -20.86,
-      "unrealizedPct": -12.13
-    },
-    {
-      "id": "2026-12-28T20:40-DOTUSDT-short",
-      "symbol": "DOT/USDT",
-      "dir": "short",
-      "grade": "A",
-      "entry": 0.5144,
-      "stop": 0.526,
-      "target": 0.485,
-      "leverage": 20,
-      "margin": 143.32,
-      "notional": 2866.4,
-      "qty": 5572.32,
-      "openedAt": "2026-12-28T20:40:49.207Z",
-      "markPrice": 0.5202,
-      "unrealizedPnl": -32.32,
-      "unrealizedPct": -22.55
-    },
-    {
-      "id": "2026-12-28T22:30-AVAXUSDT-short",
-      "symbol": "AVAX/USDT",
-      "dir": "short",
-      "grade": "A",
-      "entry": 5.58,
-      "stop": 5.67,
-      "target": 5.35,
-      "leverage": 20,
-      "margin": 143.32,
-      "notional": 2866.4,
-      "qty": 513.69,
-      "openedAt": "2026-12-28T22:30:52.997Z",
-      "markPrice": 5.648,
-      "unrealizedPnl": -34.93,
-      "unrealizedPct": -24.37
+      "markPrice": 0.9167,
+      "unrealizedPnl": -35.35,
+      "unrealizedPct": -21.16
     }
   ],
   "closed": [
@@ -11082,6 +11048,46 @@
       "pnl": 77.34,
       "pnlPct": 55.08,
       "closedAt": "2026-12-29T00:01:00.253Z"
+    },
+    {
+      "id": "2026-12-28T20:40-DOTUSDT-short",
+      "symbol": "DOT/USDT",
+      "dir": "short",
+      "grade": "A",
+      "entry": 0.5144,
+      "stop": 0.526,
+      "target": 0.485,
+      "leverage": 20,
+      "margin": 143.32,
+      "notional": 2866.4,
+      "qty": 5572.32,
+      "openedAt": "2026-12-28T20:40:49.207Z",
+      "exit": 0.526,
+      "status": "loss",
+      "resultR": -1,
+      "pnl": -64.64,
+      "pnlPct": -45.1,
+      "closedAt": "2026-12-29T04:00:51.714Z"
+    },
+    {
+      "id": "2026-12-28T22:30-AVAXUSDT-short",
+      "symbol": "AVAX/USDT",
+      "dir": "short",
+      "grade": "A",
+      "entry": 5.58,
+      "stop": 5.67,
+      "target": 5.35,
+      "leverage": 20,
+      "margin": 140.9,
+      "notional": 2818,
+      "qty": 505.02,
+      "openedAt": "2026-12-28T22:30:52.997Z",
+      "exit": 5.67,
+      "status": "loss",
+      "resultR": -1,
+      "pnl": -45.45,
+      "pnlPct": -32.26,
+      "closedAt": "2026-12-29T04:00:51.894Z"
     }
   ],
   "equityCurve": [
@@ -13280,6 +13286,14 @@
     {
       "t": "2026-12-29T00:01:00.253Z",
       "balance": 3821.95
+    },
+    {
+      "t": "2026-12-29T04:00:51.714Z",
+      "balance": 3757.31
+    },
+    {
+      "t": "2026-12-29T04:00:51.894Z",
+      "balance": 3711.86
     }
   ]
 }
