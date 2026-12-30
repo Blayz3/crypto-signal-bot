@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T22:22:09.318Z",
+  "updated": "2026-12-30T22:30:51.767Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -8,9 +8,9 @@
     "atOrAbove": 40
   },
   "balance": 4373.3,
-  "equity": 4965.6,
+  "equity": 4979.8,
   "realizedPnl": 3373.3,
-  "unrealizedPnl": 592.3,
+  "unrealizedPnl": 606.5,
   "stats": {
     "openCount": 3,
     "closedCount": 552,
@@ -32,9 +32,9 @@
       "notional": 3936,
       "qty": 1350.26,
       "openedAt": "2026-12-06T14:00:50.667Z",
-      "markPrice": 2.569,
-      "unrealizedPnl": 467.19,
-      "unrealizedPct": 237.39
+      "markPrice": 2.5581,
+      "unrealizedPnl": 481.91,
+      "unrealizedPct": 244.87
     },
     {
       "id": "2026-12-06T21:00-XRPUSDT-short",
@@ -49,9 +49,9 @@
       "notional": 3280,
       "qty": 4205.13,
       "openedAt": "2026-12-06T21:00:50.769Z",
-      "markPrice": 0.75883,
-      "unrealizedPnl": 89.02,
-      "unrealizedPct": 54.28
+      "markPrice": 0.75643,
+      "unrealizedPnl": 99.11,
+      "unrealizedPct": 60.43
     },
     {
       "id": "2026-12-29T17:30-DOGEUSDT-long",
@@ -66,9 +66,9 @@
       "notional": 3280,
       "qty": 70765.91,
       "openedAt": "2026-12-29T17:30:58.084Z",
-      "markPrice": 0.04686,
-      "unrealizedPnl": 36.09,
-      "unrealizedPct": 22.01
+      "markPrice": 0.04671,
+      "unrealizedPnl": 25.48,
+      "unrealizedPct": 15.54
     }
   ],
   "closed": [
