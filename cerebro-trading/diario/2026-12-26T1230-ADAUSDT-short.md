@@ -4,7 +4,7 @@ type: diario
 symbol: ADA/USDT
 action: short
 date: 2026-12-26T12:30:55.951Z
-status: open
+status: win
 orderType: market
 setup: short momentum continuation
 entry: 0.1271
@@ -12,7 +12,7 @@ stop: 0.1285
 target: 0.1235
 rr: 2.57
 confidence: 65
-result_r: 
+result_r: 1.29
 ---
 
 # ADA/USDT SHORT — 2026-12-26
