@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T01:00:48.800Z",
+  "updated": "2027-01-01T01:30:52.816Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -8,11 +8,11 @@
     "atOrAbove": 40
   },
   "balance": 4226.38,
-  "equity": 4962.49,
+  "equity": 4835.99,
   "realizedPnl": 3226.38,
-  "unrealizedPnl": 736.11,
+  "unrealizedPnl": 609.61,
   "stats": {
-    "openCount": 4,
+    "openCount": 5,
     "closedCount": 553,
     "wins": 184,
     "losses": 365,
@@ -32,9 +32,9 @@
       "notional": 3803.8,
       "qty": 1304.91,
       "openedAt": "2026-12-06T14:00:50.667Z",
-      "markPrice": 2.5023,
-      "unrealizedPnl": 538.53,
-      "unrealizedPct": 283.15
+      "markPrice": 2.4803,
+      "unrealizedPnl": 567.24,
+      "unrealizedPct": 298.25
     },
     {
       "id": "2026-12-06T21:00-XRPUSDT-short",
@@ -49,9 +49,9 @@
       "notional": 3169.8,
       "qty": 4063.85,
       "openedAt": "2026-12-06T21:00:50.769Z",
-      "markPrice": 0.7428,
-      "unrealizedPnl": 151.18,
-      "unrealizedPct": 95.39
+      "markPrice": 0.74041,
+      "unrealizedPnl": 160.89,
+      "unrealizedPct": 101.51
     },
     {
       "id": "2026-12-29T17:30-DOGEUSDT-long",
@@ -66,9 +66,9 @@
       "notional": 3169.8,
       "qty": 68388.35,
       "openedAt": "2026-12-29T17:30:58.084Z",
-      "markPrice": 0.0461,
-      "unrealizedPnl": -17.1,
-      "unrealizedPct": -10.79
+      "markPrice": 0.04598,
+      "unrealizedPnl": -25.3,
+      "unrealizedPct": -15.96
     },
     {
       "id": "2026-12-31T16:31-ZECUSDT-long",
@@ -83,9 +83,26 @@
       "notional": 7607.6,
       "qty": 7.65,
       "openedAt": "2026-12-31T16:31:00.147Z",
-      "markPrice": 1003.305,
-      "unrealizedPnl": 63.5,
-      "unrealizedPct": 33.39
+      "markPrice": 983.127,
+      "unrealizedPnl": -90.78,
+      "unrealizedPct": -47.73
+    },
+    {
+      "id": "2027-01-01T01:30-DOTUSDT-short",
+      "symbol": "DOT/USDT",
+      "dir": "short",
+      "grade": "A",
+      "entry": 0.52,
+      "stop": 0.525,
+      "target": 0.505,
+      "leverage": 20,
+      "margin": 158.49,
+      "notional": 3169.8,
+      "qty": 6095.77,
+      "openedAt": "2027-01-01T01:30:51.057Z",
+      "markPrice": 0.5204,
+      "unrealizedPnl": -2.44,
+      "unrealizedPct": -1.54
     }
   ],
   "closed": [
