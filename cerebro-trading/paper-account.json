@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T18:00:53.914Z",
+  "updated": "2027-01-01T18:31:11.375Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -7,16 +7,16 @@
     "below": 20,
     "atOrAbove": 40
   },
-  "balance": 4195.9,
-  "equity": 5046.75,
-  "realizedPnl": 3195.9,
-  "unrealizedPnl": 850.85,
+  "balance": 4161.98,
+  "equity": 4981.19,
+  "realizedPnl": 3161.98,
+  "unrealizedPnl": 819.21,
   "stats": {
-    "openCount": 7,
-    "closedCount": 554,
+    "openCount": 6,
+    "closedCount": 555,
     "wins": 184,
-    "losses": 366,
-    "winRate": 33.21
+    "losses": 367,
+    "winRate": 33.15
   },
   "open": [
     {
@@ -28,13 +28,13 @@
       "stop": 3.28,
       "target": 2.185,
       "leverage": 20,
-      "margin": 188.82,
-      "notional": 3776.4,
-      "qty": 1295.51,
+      "margin": 187.29,
+      "notional": 3745.8,
+      "qty": 1285.01,
       "openedAt": "2026-12-06T14:00:50.667Z",
-      "markPrice": 2.71,
-      "unrealizedPnl": 265.58,
-      "unrealizedPct": 140.65
+      "markPrice": 2.6958,
+      "unrealizedPnl": 281.67,
+      "unrealizedPct": 150.39
     },
     {
       "id": "2026-12-06T21:00-XRPUSDT-short",
@@ -45,13 +45,13 @@
       "stop": 0.838,
       "target": 0.7,
       "leverage": 20,
-      "margin": 157.35,
-      "notional": 3147,
-      "qty": 4034.62,
+      "margin": 156.07,
+      "notional": 3121.4,
+      "qty": 4001.79,
       "openedAt": "2026-12-06T21:00:50.769Z",
-      "markPrice": 0.75339,
-      "unrealizedPnl": 107.36,
-      "unrealizedPct": 68.23
+      "markPrice": 0.75316,
+      "unrealizedPnl": 107.41,
+      "unrealizedPct": 68.82
     },
     {
       "id": "2026-12-29T17:30-DOGEUSDT-long",
@@ -62,13 +62,13 @@
       "stop": 0.04455,
       "target": 0.05,
       "leverage": 20,
-      "margin": 157.35,
-      "notional": 3147,
-      "qty": 67896.44,
+      "margin": 156.07,
+      "notional": 3121.4,
+      "qty": 67344.12,
       "openedAt": "2026-12-29T17:30:58.084Z",
-      "markPrice": 0.04641,
-      "unrealizedPnl": 4.07,
-      "unrealizedPct": 2.59
+      "markPrice": 0.0463,
+      "unrealizedPnl": -3.37,
+      "unrealizedPct": -2.16
     },
     {
       "id": "2026-12-31T16:31-ZECUSDT-long",
@@ -79,13 +79,13 @@
       "stop": 965,
       "target": 1075,
       "leverage": 40,
-      "margin": 188.82,
-      "notional": 7552.8,
-      "qty": 7.59,
+      "margin": 187.29,
+      "notional": 7491.6,
+      "qty": 7.53,
       "openedAt": "2026-12-31T16:31:00.147Z",
-      "markPrice": 1039.493,
-      "unrealizedPnl": 337.74,
-      "unrealizedPct": 178.87
+      "markPrice": 1035.272,
+      "unrealizedPnl": 303.22,
+      "unrealizedPct": 161.9
     },
     {
       "id": "2027-01-01T11:30-UNIUSDT-long",
@@ -96,13 +96,13 @@
       "stop": 4.79,
       "target": 4.96,
       "leverage": 20,
-      "margin": 157.35,
-      "notional": 3147,
-      "qty": 650.21,
+      "margin": 156.07,
+      "notional": 3121.4,
+      "qty": 644.92,
       "openedAt": "2027-01-01T11:30:42.987Z",
-      "markPrice": 4.8613,
-      "unrealizedPnl": 13.85,
-      "unrealizedPct": 8.8
+      "markPrice": 4.8451,
+      "unrealizedPnl": 3.29,
+      "unrealizedPct": 2.11
     },
     {
       "id": "2027-01-01T14:30-HYPEUSDT-long",
@@ -113,30 +113,13 @@
       "stop": 70.3,
       "target": 74.2,
       "leverage": 40,
-      "margin": 188.82,
-      "notional": 7552.8,
-      "qty": 105.46,
+      "margin": 187.29,
+      "notional": 7491.6,
+      "qty": 104.6,
       "openedAt": "2027-01-01T14:30:59.491Z",
-      "markPrice": 72.903,
-      "unrealizedPnl": 135.3,
-      "unrealizedPct": 71.66
-    },
-    {
-      "id": "2027-01-01T15:01-WIFUSDT-long",
-      "symbol": "WIF/USDT",
-      "dir": "long",
-      "grade": "A",
-      "entry": 0.1206,
-      "stop": 0.1193,
-      "target": 0.1232,
-      "leverage": 20,
-      "margin": 157.35,
-      "notional": 3147,
-      "qty": 26094.53,
-      "openedAt": "2027-01-01T15:01:04.845Z",
-      "markPrice": 0.1201,
-      "unrealizedPnl": -13.05,
-      "unrealizedPct": -8.29
+      "markPrice": 72.834,
+      "unrealizedPnl": 126.99,
+      "unrealizedPct": 67.8
     }
   ],
   "closed": [
@@ -11219,6 +11202,26 @@
       "pnl": -30.48,
       "pnlPct": -19.23,
       "closedAt": "2027-01-01T03:00:51.917Z"
+    },
+    {
+      "id": "2027-01-01T15:01-WIFUSDT-long",
+      "symbol": "WIF/USDT",
+      "dir": "long",
+      "grade": "A",
+      "entry": 0.1206,
+      "stop": 0.1193,
+      "target": 0.1232,
+      "leverage": 20,
+      "margin": 157.35,
+      "notional": 3147,
+      "qty": 26094.53,
+      "openedAt": "2027-01-01T15:01:04.845Z",
+      "exit": 0.1193,
+      "status": "loss",
+      "resultR": -1,
+      "pnl": -33.92,
+      "pnlPct": -21.56,
+      "closedAt": "2027-01-01T18:30:56.601Z"
     }
   ],
   "equityCurve": [
@@ -13441,6 +13444,10 @@
     {
       "t": "2027-01-01T03:00:51.917Z",
       "balance": 4195.9
+    },
+    {
+      "t": "2027-01-01T18:30:56.601Z",
+      "balance": 4161.98
     }
   ]
 }
