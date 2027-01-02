@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T03:30:43.794Z",
+  "updated": "2027-01-02T04:00:43.401Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -8,9 +8,9 @@
     "atOrAbove": 40
   },
   "balance": 3701.99,
-  "equity": 4308.31,
+  "equity": 4297.23,
   "realizedPnl": 2701.99,
-  "unrealizedPnl": 606.32,
+  "unrealizedPnl": 595.24,
   "stats": {
     "openCount": 3,
     "closedCount": 559,
@@ -32,9 +32,9 @@
       "notional": 3331.8,
       "qty": 1142.98,
       "openedAt": "2026-12-06T14:00:50.667Z",
-      "markPrice": 2.5594,
-      "unrealizedPnl": 406.45,
-      "unrealizedPct": 243.98
+      "markPrice": 2.5635,
+      "unrealizedPnl": 401.76,
+      "unrealizedPct": 241.17
     },
     {
       "id": "2026-12-06T21:00-XRPUSDT-short",
@@ -49,9 +49,9 @@
       "notional": 2776.4,
       "qty": 3559.49,
       "openedAt": "2026-12-06T21:00:50.769Z",
-      "markPrice": 0.72385,
-      "unrealizedPnl": 199.87,
-      "unrealizedPct": 143.98
+      "markPrice": 0.72443,
+      "unrealizedPnl": 197.8,
+      "unrealizedPct": 142.49
     },
     {
       "id": "2027-01-02T01:00-LTCUSDT-long",
@@ -66,9 +66,9 @@
       "notional": 5552.8,
       "qty": 143.97,
       "openedAt": "2027-01-02T01:00:44.180Z",
-      "markPrice": 38.57,
-      "unrealizedPnl": 0,
-      "unrealizedPct": 0
+      "markPrice": 38.54,
+      "unrealizedPnl": -4.32,
+      "unrealizedPct": -3.11
     }
   ],
   "closed": [
