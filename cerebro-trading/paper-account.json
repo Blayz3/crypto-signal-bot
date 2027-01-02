@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T05:00:41.997Z",
+  "updated": "2027-01-02T05:30:39.893Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -7,16 +7,16 @@
     "below": 20,
     "atOrAbove": 40
   },
-  "balance": 3701.99,
-  "equity": 4355.75,
-  "realizedPnl": 2701.99,
-  "unrealizedPnl": 653.76,
+  "balance": 3619.93,
+  "equity": 4312.85,
+  "realizedPnl": 2619.93,
+  "unrealizedPnl": 692.92,
   "stats": {
-    "openCount": 3,
-    "closedCount": 559,
+    "openCount": 2,
+    "closedCount": 560,
     "wins": 184,
-    "losses": 371,
-    "winRate": 32.92
+    "losses": 372,
+    "winRate": 32.86
   },
   "open": [
     {
@@ -28,13 +28,13 @@
       "stop": 3.28,
       "target": 2.185,
       "leverage": 20,
-      "margin": 166.59,
-      "notional": 3331.8,
-      "qty": 1142.98,
+      "margin": 162.9,
+      "notional": 3258,
+      "qty": 1117.67,
       "openedAt": "2026-12-06T14:00:50.667Z",
-      "markPrice": 2.5185,
-      "unrealizedPnl": 453.19,
-      "unrealizedPct": 272.04
+      "markPrice": 2.4865,
+      "unrealizedPnl": 478.92,
+      "unrealizedPct": 294
     },
     {
       "id": "2026-12-06T21:00-XRPUSDT-short",
@@ -45,30 +45,13 @@
       "stop": 0.838,
       "target": 0.7,
       "leverage": 20,
-      "margin": 138.82,
-      "notional": 2776.4,
-      "qty": 3559.49,
+      "margin": 135.75,
+      "notional": 2715,
+      "qty": 3480.77,
       "openedAt": "2026-12-06T21:00:50.769Z",
-      "markPrice": 0.72163,
-      "unrealizedPnl": 207.77,
-      "unrealizedPct": 149.67
-    },
-    {
-      "id": "2027-01-02T01:00-LTCUSDT-long",
-      "symbol": "LTC/USDT",
-      "dir": "long",
-      "grade": "A",
-      "entry": 38.57,
-      "stop": 38,
-      "target": 39.81,
-      "leverage": 40,
-      "margin": 138.82,
-      "notional": 5552.8,
-      "qty": 143.97,
-      "openedAt": "2027-01-02T01:00:44.180Z",
-      "markPrice": 38.52,
-      "unrealizedPnl": -7.2,
-      "unrealizedPct": -5.19
+      "markPrice": 0.71852,
+      "unrealizedPnl": 214,
+      "unrealizedPct": 157.64
     }
   ],
   "closed": [
@@ -11251,6 +11234,26 @@
       "pnl": -174.44,
       "pnlPct": -100,
       "closedAt": "2027-01-02T02:30:35.049Z"
+    },
+    {
+      "id": "2027-01-02T01:00-LTCUSDT-long",
+      "symbol": "LTC/USDT",
+      "dir": "long",
+      "grade": "A",
+      "entry": 38.57,
+      "stop": 38,
+      "target": 39.81,
+      "leverage": 40,
+      "margin": 138.82,
+      "notional": 5552.8,
+      "qty": 143.97,
+      "openedAt": "2027-01-02T01:00:44.180Z",
+      "exit": 38,
+      "status": "loss",
+      "resultR": -1,
+      "pnl": -82.06,
+      "pnlPct": -59.11,
+      "closedAt": "2027-01-02T05:30:36.846Z"
     }
   ],
   "equityCurve": [
@@ -13493,6 +13496,10 @@
     {
       "t": "2027-01-02T02:30:35.049Z",
       "balance": 3701.99
+    },
+    {
+      "t": "2027-01-02T05:30:36.846Z",
+      "balance": 3619.93
     }
   ]
 }
