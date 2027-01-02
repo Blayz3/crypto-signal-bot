@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T12:00:56.935Z",
+  "updated": "2027-01-02T12:31:04.922Z",
   "marginPerTrade": 200,
   "startingBalance": 1000,
   "leverageRule": {
@@ -8,9 +8,9 @@
     "atOrAbove": 40
   },
   "balance": 3619.93,
-  "equity": 4314.51,
+  "equity": 4323.71,
   "realizedPnl": 2619.93,
-  "unrealizedPnl": 694.58,
+  "unrealizedPnl": 703.78,
   "stats": {
     "openCount": 3,
     "closedCount": 560,
@@ -32,9 +32,9 @@
       "notional": 3258,
       "qty": 1117.67,
       "openedAt": "2026-12-06T14:00:50.667Z",
-      "markPrice": 2.4739,
-      "unrealizedPnl": 493,
-      "unrealizedPct": 302.64
+      "markPrice": 2.4645,
+      "unrealizedPnl": 503.51,
+      "unrealizedPct": 309.09
     },
     {
       "id": "2026-12-06T21:00-XRPUSDT-short",
@@ -49,9 +49,9 @@
       "notional": 2715,
       "qty": 3480.77,
       "openedAt": "2026-12-06T21:00:50.769Z",
-      "markPrice": 0.7224,
-      "unrealizedPnl": 200.49,
-      "unrealizedPct": 147.69
+      "markPrice": 0.72262,
+      "unrealizedPnl": 199.73,
+      "unrealizedPct": 147.13
     },
     {
       "id": "2027-01-02T11:30-DOTUSDT-short",
@@ -66,9 +66,9 @@
       "notional": 2715,
       "qty": 5441.97,
       "openedAt": "2027-01-02T11:30:46.157Z",
-      "markPrice": 0.4987,
-      "unrealizedPnl": 1.09,
-      "unrealizedPct": 0.8
+      "markPrice": 0.4988,
+      "unrealizedPnl": 0.54,
+      "unrealizedPct": 0.4
     }
   ],
   "closed": [
